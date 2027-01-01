@@ -1,0 +1,12 @@
+mdl_user	COUNT(*)
+mdl_user	15
+mdl_course	5
+mdl_files	5
+mdl_assign_submission	0
+mdl_grade_grades	120
+Table	Checksum
+moodle.mdl_user	1667794736
+moodle.mdl_course	2491299357
+moodle.mdl_files	2620081497
+moodle.mdl_assign_submission	0
+moodle.mdl_grade_grades	612558919

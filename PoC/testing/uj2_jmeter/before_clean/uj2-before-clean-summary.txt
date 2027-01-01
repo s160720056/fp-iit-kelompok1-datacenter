@@ -1,0 +1,28 @@
+Total baris data timestamps.csv: 16 (target: 16)
+
+=== L1 ===
+  r1: req= 3628 | avg=  172.1ms | p95=   351.5ms | thr=30.35/s | err= 0.00% | -
+  r2: req= 3660 | avg=  163.9ms | p95=   375.0ms | thr=30.72/s | err= 0.00% | -
+  r3: req= 3855 | avg=  118.7ms | p95=   259.0ms | thr=32.28/s | err= 0.00% | -
+  r4: req= 3576 | avg=  188.8ms | p95=   443.1ms | thr=29.93/s | err= 0.00% | -
+  r5: req= 3737 | avg=  147.7ms | p95=   330.1ms | thr=31.35/s | err= 0.00% | -
+  RINGKASAN L1 (n=5): avg=158.25±26.62ms (med 163.9, min 118.7, max 188.8) | p95=351.76±67.02ms (med 351.5) | thr=30.93±0.92/s (med 30.72) | err=0.00±0.00%
+  vs AFTER ref       : avg=174.70ms (+10.4%) | p95=410.02ms (+16.6%) | thr=30.56/s (-1.2%) | err=0.00%
+
+=== L2 ===
+  r1: req= 5787 | avg=  415.2ms | p95=   787.0ms | thr=48.38/s | err= 0.00% | -
+  r2: req= 6940 | avg=  219.5ms | p95=   652.9ms | thr=58.17/s | err= 0.00% | -
+  r3: req= 6306 | avg=  322.4ms | p95=   950.6ms | thr=52.39/s | err= 0.00% | -
+  r4: req= 6232 | avg=  328.7ms | p95=   916.7ms | thr=52.12/s | err= 0.00% | -
+  r5: req= 6554 | avg=  282.5ms | p95=   839.5ms | thr=54.27/s | err= 0.00% | -
+  RINGKASAN L2 (n=5): avg=313.66±71.48ms (med 322.4, min 219.5, max 415.2) | p95=829.36±117.64ms (med 839.5) | thr=53.07±3.56/s (med 52.39) | err=0.00±0.00%
+  vs AFTER ref       : avg=259.28ms (-17.3%) | p95=620.66ms (-25.2%) | thr=55.63/s (+4.8%) | err=0.00%
+
+=== L3 ===
+  r1: req=10714 | avg=  717.4ms | p95=  1458.0ms | thr=89.16/s | err= 0.00% | -
+  r2: req=10574 | avg=  735.5ms | p95=  1842.8ms | thr=88.06/s | err= 0.00% | -
+  r3: req=10766 | avg=  706.0ms | p95=  1456.6ms | thr=89.47/s | err= 0.00% | -
+  r4: req=10368 | avg=  767.3ms | p95=  1905.5ms | thr=86.62/s | err= 0.00% | -
+  r5: req=10403 | avg=  759.9ms | p95=  1670.6ms | thr=86.77/s | err= 0.00% | -
+  RINGKASAN L3 (n=5): avg=737.21±26.41ms (med 735.5, min 706.0, max 767.3) | p95=1666.71±209.60ms (med 1670.6) | thr=88.02±1.32/s (med 88.06) | err=0.00±0.00%
+  vs AFTER ref       : avg=702.58ms (-4.7%) | p95=1686.46ms (+1.2%) | thr=90.29/s (+2.6%) | err=0.08%
