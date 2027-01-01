@@ -1,0 +1,28 @@
+=== WAKTU ===
+Fri Jan  1 10:06:47 PM WIB 2027
+=== TIMERS ===
+NEXT                            LEFT LAST                           PASSED UNIT                ACTIVATES
+Sun 2027-01-03 01:00:00 WIB 1 day 2h Sat 2027-01-02 04:56:25 WIB 10min ago backup-moodle.timer backup-moodle.service
+
+1 timers listed.
+Pass --all to see loaded but inactive timers, too.
+=== STATUS SERVICE ===
+× backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum
+     Loaded: loaded (/etc/systemd/system/backup-moodle.service; static)
+     Active: failed (Result: exit-code) since Fri 2027-01-01 21:56:47 WIB; 10min ago
+ Invocation: 55f87d2340d54cdea9ade5d272be712f
+TriggeredBy: ● backup-moodle.timer
+    Process: 2012 ExecStart=/usr/local/sbin/backup-moodle.sh (code=exited, status=255/EXCEPTION)
+   Main PID: 2012 (code=exited, status=255/EXCEPTION)
+   Mem peak: 3.4M
+        CPU: 24ms
+
+Jan 02 04:56:39 proxmox systemd[1]: Starting backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum...
+Jan 02 04:56:43 proxmox backup-moodle.sh[2027]: ssh: connect to host 10.10.10.11 port 22: No route to host
+Jan 01 21:56:47 proxmox backup-moodle.sh[2211]: ssh: connect to host 10.10.10.11 port 22: No route to host
+Jan 01 21:56:47 proxmox systemd[1]: backup-moodle.service: Main process exited, code=exited, status=255/EXCEPTION
+Jan 01 21:56:47 proxmox systemd[1]: backup-moodle.service: Failed with result 'exit-code'.
+Jan 01 21:56:47 proxmox systemd[1]: Failed to start backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum.
+=== CEK DISK FISIK /mnt/backup-ext ===
+/ -> dev=64513
+/mnt/backup-ext -> dev=64513

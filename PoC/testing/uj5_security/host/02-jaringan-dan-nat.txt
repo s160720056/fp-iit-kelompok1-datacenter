@@ -1,0 +1,12 @@
+=== IP ROUTE ===
+default via 10.113.242.87 dev wlp6s0 
+10.10.10.0/24 dev vmbr1 proto kernel scope link src 10.10.10.1 
+10.113.242.0/24 dev wlp6s0 proto kernel scope link src 10.113.242.74 
+172.16.123.0/24 dev vmbr0 proto kernel scope link src 172.16.123.1 
+=== IPTABLES NAT POSTROUTING ===
+-P POSTROUTING ACCEPT
+-A POSTROUTING -s 172.16.123.0/24 -d 10.113.242.0/24 -j RETURN
+-A POSTROUTING -s 172.16.123.0/24 -o wlp6s0 -j MASQUERADE
+-A POSTROUTING -s 10.10.10.0/24 -o wlp6s0 -j MASQUERADE
+=== IP FORWARD ===
+1

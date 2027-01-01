@@ -1,0 +1,76 @@
+=== UFW ===
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 3306/tcp                   ALLOW IN    10.10.10.11               
+[ 2] 9100/tcp                   ALLOW IN    10.10.10.13               
+[ 3] 9104/tcp                   ALLOW IN    10.10.10.13               
+[ 4] 22/tcp                     ALLOW IN    172.16.123.1              
+[ 5] 22/tcp                     ALLOW IN    10.10.10.1                
+
+=== sshd -T ===
+permitrootlogin prohibit-password
+passwordauthentication yes
+kbdinteractiveauthentication no
+=== LISTENING PORTS ===
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                                 
+LISTEN 0      4096         0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=1734,fd=3),("systemd",pid=1,fd=101))
+LISTEN 0      4096     10.10.10.12:9104      0.0.0.0:*    users:(("prometheus-mysq",pid=1044,fd=3))              
+LISTEN 0      4096     10.10.10.12:9100      0.0.0.0:*    users:(("prometheus-node",pid=1048,fd=3))              
+LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=581,fd=17))              
+LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=581,fd=19))              
+LISTEN 0      80       10.10.10.12:3306      0.0.0.0:*    users:(("mariadbd",pid=1310,fd=126))                   
+LISTEN 0      4096            [::]:22           [::]:*    users:(("sshd",pid=1734,fd=4),("systemd",pid=1,fd=102))
+=== SERVICES ===
+  mariadb.service                                                                           loaded    active   running MariaDB 11.8.6 database server
+  prometheus-mysqld-exporter.service                                                        loaded    active   running Prometheus exporter for MySQL server
+  prometheus-node-exporter-apt.service                                                      loaded    inactive dead    Collect apt metrics for prometheus-node-exporter
+  prometheus-node-exporter-ipmitool-sensor.service                                          loaded    inactive dead    Collect ipmitool sensor metrics for prometheus-node-exporter
+  prometheus-node-exporter-mellanox-hca-temp.service                                        loaded    inactive dead    Collect Mellanox HCA temperatures for prometheus-node-exporter
+  prometheus-node-exporter-nvme.service                                                     loaded    inactive dead    Collect NVMe metrics for prometheus-node-exporter
+  prometheus-node-exporter-smartmon.service                                                 loaded    inactive dead    Collect SMART metrics for prometheus-node-exporter
+  prometheus-node-exporter.service                                                          loaded    active   running Prometheus exporter for machine metrics
+  qemu-guest-agent.service                                                                  loaded    active   running QEMU Guest Agent
+=== APT UPGRADABLE ===
+Listing...
+apt/resolute-updates 3.2.2ubuntu0.1 amd64 [upgradable from: 3.2.1ubuntu0.1]
+base-files/resolute-updates 14ubuntu6.3 amd64 [upgradable from: 14ubuntu6.2]
+dirmngr/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+distro-info/resolute-updates 1.15ubuntu0.1 amd64 [upgradable from: 1.15]
+dmidecode/resolute-updates 3.6-2ubuntu1 amd64 [upgradable from: 3.6-2build1]
+fwupd/resolute-updates 2.1.6-3ubuntu4~26.04.1 amd64 [upgradable from: 2.1.1-1ubuntu3.1]
+gnupg-l10n/resolute-updates 2.4.8-4ubuntu3.2 all [upgradable from: 2.4.8-4ubuntu3.1]
+gnupg-utils/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+gnupg/resolute-updates 2.4.8-4ubuntu3.2 all [upgradable from: 2.4.8-4ubuntu3.1]
+gpg-agent/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+gpg-wks-client/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+gpg/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+gpgconf/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+gpgsm/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+gpgv/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+libapt-pkg7.0/resolute-updates 3.2.2ubuntu0.1 amd64 [upgradable from: 3.2.1ubuntu0.1]
+libaudit-common/resolute-updates 1:4.1.2-1ubuntu0.1 all [upgradable from: 1:4.1.2-1build1]
+libaudit1/resolute-updates 1:4.1.2-1ubuntu0.1 amd64 [upgradable from: 1:4.1.2-1build1]
+libc-bin/resolute-updates,resolute-security 2.43-2ubuntu2.9 amd64 [upgradable from: 2.43-2ubuntu2.8]
+libc-dev-bin/resolute-updates,resolute-security 2.43-2ubuntu2.9 amd64 [upgradable from: 2.43-2ubuntu2.8]
+libc-gconv-modules-extra/resolute-updates,resolute-security 2.43-2ubuntu2.9 amd64 [upgradable from: 2.43-2ubuntu2.8]
+libc6-dev/resolute-updates,resolute-security 2.43-2ubuntu2.9 amd64 [upgradable from: 2.43-2ubuntu2.8]
+libc6/resolute-updates,resolute-security 2.43-2ubuntu2.9 amd64 [upgradable from: 2.43-2ubuntu2.8]
+libdrm-amdgpu1/resolute-updates 2.4.134-3~ubuntu0.26.04.1 amd64 [upgradable from: 2.4.131-1]
+libdrm-common/resolute-updates 2.4.134-3~ubuntu0.26.04.1 all [upgradable from: 2.4.131-1]
+libdrm2/resolute-updates 2.4.134-3~ubuntu0.26.04.1 amd64 [upgradable from: 2.4.131-1]
+libexpat1/resolute-updates,resolute-security 2.7.4-1ubuntu0.6 amd64 [upgradable from: 2.7.4-1ubuntu0.5]
+libflashrom1/resolute-updates 1.6.0-2ubuntu1.1 amd64 [upgradable from: 1.6.0-2ubuntu1]
+libfwupd3/resolute-updates 2.1.6-3ubuntu4~26.04.1 amd64 [upgradable from: 2.1.1-1ubuntu3.1]
+libldap-common/resolute-updates 2.6.13+dfsg-0ubuntu0.26.04.1 all [upgradable from: 2.6.10+dfsg-1ubuntu5]
+libldap2/resolute-updates 2.6.13+dfsg-0ubuntu0.26.04.1 amd64 [upgradable from: 2.6.10+dfsg-1ubuntu5]
+libnetplan1/resolute-updates 1.2-1ubuntu5.1 amd64 [upgradable from: 1.2-1ubuntu5]
+libnss-systemd/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+libpam-systemd/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+libsystemd-shared/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+libsystemd0/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+libudev1/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+locales/resolute-updates,resolute-security 2.43-2ubuntu2.9 all [upgradable from: 2.43-2ubuntu2.8]
+mdadm/resolute-updates 4.5-5ubuntu1.1 amd64 [upgradable from: 4.5-5ubuntu1]
+=== UNATTENDED UPGRADES LOG ===

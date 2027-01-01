@@ -1,0 +1,35 @@
+=== DB COUNTS & CHECKSUMS ===
+tbl	cnt
+mdl_user	15
+mdl_course	5
+mdl_files	5
+mdl_assign_submission	0
+mdl_grade_grades	120
+Table	Checksum
+moodle.mdl_user	884744210
+moodle.mdl_course	2491299357
+moodle.mdl_files	2620081497
+moodle.mdl_assign_submission	0
+moodle.mdl_grade_grades	612558919
+id	username	lastlogin	lastaccess	currentlogin	timemodified
+1	guest	0	0	0	1798187136
+2	admin	1798187656	1798202708	1798202708	1798187766
+3	dosen_al	0	1798188896	1798188896	1798187867
+4	dosen_sari	0	0	0	1798187867
+5	dosen_budi	0	0	0	1798187867
+6	mhs_rakha	1798637755	1798732391	1798732391	1798187867
+7	mhs_nadia	0	0	0	1798187867
+8	mhs_dimas	0	0	0	1798187867
+9	mhs_alya	0	0	0	1798187867
+10	mhs_fajar	0	0	0	1798187867
+11	mhs_citra	0	0	0	1798187867
+12	mhs_rizky	0	0	0	1798187867
+13	mhs_dewi	0	0	0	1798187867
+14	mhs_ilham	0	0	0	1798187867
+15	mhs_tari	0	0	0	1798187867
+id	shortname	timemodified	cacherev
+1	univ	1798187857	1798197555
+2	BASDAT101	1798187867	1798197555
+3	WEB201	1798187870	1798197555
+4	ALG102	1798187872	1798197555
+5	ERP301	1798187874	1798197555

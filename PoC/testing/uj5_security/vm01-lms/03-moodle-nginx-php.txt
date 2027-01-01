@@ -1,0 +1,56 @@
+=== TLS CERT  ===
+subject=CN=172.16.123.133
+issuer=CN=172.16.123.133
+notBefore=Dec 25 10:53:33 2026 GMT
+notAfter=Dec 25 10:53:33 2027 GMT
+=== NGINX SITES-ENABLED ===
+total 8
+drwxr-xr-x 2 root root 4096 Dec 25 10:53 .
+drwxr-xr-x 8 root root 4096 Dec 25 10:45 ..
+lrwxrwxrwx 1 root root   33 Dec 25 10:53 moodle -> /etc/nginx/sites-available/moodle
+=== PHP MODULES ===
+bcmath
+curl
+gd
+intl
+libxml
+mbstring
+mysqli
+SimpleXML
+soap
+sodium
+xml
+xmlreader
+xmlwriter
+Zend OPcache
+zip
+Zend OPcache
+=== OPCACHE ===
+opcache.enable => On => On
+opcache.enable_cli => Off => Off
+opcache.enable_file_override => Off => Off
+opcache.max_accelerated_files => 10000 => 10000
+opcache.memory_consumption => 128 => 128
+opcache.revalidate_freq => 2 => 2
+=== UKURAN MOODLE ===
+748M	/var/www/moodle
+1.4G	/var/www/moodledata
+=== HTTP->HTTPS HEADER (disanitasi) ===
+HTTP/1.1 301 Moved Permanently
+Server: nginx/1.28.3 (Ubuntu)
+Date: Fri, 01 Jan 2027 15:15:49 GMT
+Content-Type: text/html
+Content-Length: 178
+Connection: keep-alive
+Location: https://127.0.0.1/
+
+---
+HTTP/1.1 303 See Other
+Server: nginx/1.28.3 (Ubuntu)
+Date: Fri, 01 Jan 2027 15:15:54 GMT
+Content-Type: text/html; charset=UTF-8
+Connection: keep-alive
+X-Redirect-By: Moodle
+Location: https://172.16.123.133/
+Content-Language: en
+

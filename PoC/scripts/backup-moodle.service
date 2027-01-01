@@ -1,0 +1,8 @@
+[Unit]
+Description=Backup harian Moodle (DB + moodledata) dan verifikasi checksum
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/backup-moodle.sh

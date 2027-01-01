@@ -1,0 +1,31 @@
+auto lo
+iface lo inet loopback
+
+iface nic0 inet manual
+
+auto wlp6s0
+iface wlp6s0 inet dhcp
+    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+
+auto vmbr0
+iface vmbr0 inet static
+    address 172.16.123.1/24
+    bridge-ports none
+    bridge-stp off
+    bridge-fd 0
+    post-up   echo 1 > /proc/sys/net/ipv4/ip_forward
+    post-up   iptables -t nat -I POSTROUTING 1 -s 172.16.123.0/24 -d 10.113.242.0/24 -j RETURN
+    post-up   iptables -t nat -A POSTROUTING -s 172.16.123.0/24 -o wlp6s0 -j MASQUERADE
+    post-down iptables -t nat -D POSTROUTING -s 172.16.123.0/24 -d 10.113.242.0/24 -j RETURN || true
+    post-down iptables -t nat -D POSTROUTING -s 172.16.123.0/24 -o wlp6s0 -j MASQUERADE || true
+
+auto vmbr1
+iface vmbr1 inet static
+    address 10.10.10.1/24
+    bridge-ports none
+    bridge-stp off
+    bridge-fd 0
+    post-up   iptables -t nat -A POSTROUTING -s 10.10.10.0/24 -o wlp6s0 -j MASQUERADE
+    post-down iptables -t nat -D POSTROUTING -s 10.10.10.0/24 -o wlp6s0 -j MASQUERADE || true
+
+source /etc/network/interfaces.d/*

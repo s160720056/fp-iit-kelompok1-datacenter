@@ -1,0 +1,1 @@
+ARGS="--web.listen-address=10.10.10.12:9104 --config.my-cnf=/etc/.mysqld_exporter.cnf"

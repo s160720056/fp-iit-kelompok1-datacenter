@@ -1,0 +1,50 @@
+2026-12-25 20:30:17 INFO: Starting Backup of VM 101 (qemu)
+2026-12-25 20:30:17 INFO: status = stopped
+2026-12-25 20:30:17 INFO: backup mode: stop
+2026-12-25 20:30:17 INFO: ionice priority: 7
+2026-12-25 20:30:17 INFO: VM Name: vm01-lms
+2026-12-25 20:30:17 INFO: include disk 'scsi0' 'local-lvm:vm-101-disk-0' 40G
+2026-12-25 20:30:17 INFO: snapshots found (not included into backup)
+2026-12-25 20:30:17 INFO: creating vzdump archive '/var/lib/vz/dump/vzdump-qemu-101-2026_12_25-20_30_16.vma.zst'
+2026-12-25 20:30:17 INFO: starting kvm to execute backup task
+2026-12-25 20:30:20 INFO: starting backup via QMP command
+2026-12-25 20:30:20 INFO: started backup task '0a3ccb31-51a8-404e-91c0-f675545788de'
+2026-12-25 20:30:23 INFO:   0% (377.0 MiB of 40.0 GiB) in 3s, read: 125.7 MiB/s, write: 74.0 MiB/s
+2026-12-25 20:30:26 INFO:   5% (2.2 GiB of 40.0 GiB) in 6s, read: 623.5 MiB/s, write: 44.2 MiB/s
+2026-12-25 20:30:31 INFO:   6% (2.4 GiB of 40.0 GiB) in 11s, read: 49.3 MiB/s, write: 45.1 MiB/s
+2026-12-25 20:30:37 INFO:   7% (2.8 GiB of 40.0 GiB) in 17s, read: 64.6 MiB/s, write: 62.6 MiB/s
+2026-12-25 20:30:43 INFO:   8% (3.2 GiB of 40.0 GiB) in 23s, read: 69.5 MiB/s, write: 65.1 MiB/s
+2026-12-25 20:30:54 INFO:   9% (3.6 GiB of 40.0 GiB) in 34s, read: 38.9 MiB/s, write: 36.4 MiB/s
+2026-12-25 20:31:02 INFO:  12% (4.9 GiB of 40.0 GiB) in 42s, read: 156.8 MiB/s, write: 44.1 MiB/s
+2026-12-25 20:31:05 INFO:  17% (7.0 GiB of 40.0 GiB) in 45s, read: 716.2 MiB/s, write: 156.0 KiB/s
+2026-12-25 20:31:08 INFO:  18% (7.3 GiB of 40.0 GiB) in 48s, read: 100.6 MiB/s, write: 52.2 MiB/s
+2026-12-25 20:31:14 INFO:  19% (7.6 GiB of 40.0 GiB) in 54s, read: 60.4 MiB/s, write: 54.1 MiB/s
+2026-12-25 20:31:24 INFO:  20% (8.1 GiB of 40.0 GiB) in 1m 4s, read: 45.3 MiB/s, write: 34.0 MiB/s
+2026-12-25 20:31:30 INFO:  21% (8.4 GiB of 40.0 GiB) in 1m 10s, read: 59.8 MiB/s, write: 46.3 MiB/s
+2026-12-25 20:31:43 INFO:  22% (8.8 GiB of 40.0 GiB) in 1m 23s, read: 31.5 MiB/s, write: 31.5 MiB/s
+2026-12-25 20:31:52 INFO:  23% (9.3 GiB of 40.0 GiB) in 1m 32s, read: 57.0 MiB/s, write: 39.9 MiB/s
+2026-12-25 20:31:55 INFO:  25% (10.2 GiB of 40.0 GiB) in 1m 35s, read: 319.7 MiB/s, write: 50.6 MiB/s
+2026-12-25 20:32:00 INFO:  26% (10.4 GiB of 40.0 GiB) in 1m 40s, read: 40.6 MiB/s, write: 40.5 MiB/s
+2026-12-25 20:32:09 INFO:  27% (10.8 GiB of 40.0 GiB) in 1m 49s, read: 45.7 MiB/s, write: 36.1 MiB/s
+2026-12-25 20:32:12 INFO:  29% (12.0 GiB of 40.0 GiB) in 1m 52s, read: 390.7 MiB/s, write: 0 B/s
+2026-12-25 20:32:15 INFO:  30% (12.2 GiB of 40.0 GiB) in 1m 55s, read: 58.1 MiB/s, write: 27.6 MiB/s
+2026-12-25 20:32:24 INFO:  31% (12.4 GiB of 40.0 GiB) in 2m 4s, read: 33.0 MiB/s, write: 32.7 MiB/s
+2026-12-25 20:32:29 INFO:  32% (12.8 GiB of 40.0 GiB) in 2m 9s, read: 79.8 MiB/s, write: 77.2 MiB/s
+2026-12-25 20:32:34 INFO:  33% (13.3 GiB of 40.0 GiB) in 2m 14s, read: 86.8 MiB/s, write: 84.6 MiB/s
+2026-12-25 20:32:37 INFO:  35% (14.2 GiB of 40.0 GiB) in 2m 17s, read: 323.0 MiB/s, write: 67.1 MiB/s
+2026-12-25 20:32:40 INFO:  36% (14.6 GiB of 40.0 GiB) in 2m 20s, read: 136.6 MiB/s, write: 92.4 MiB/s
+2026-12-25 20:32:43 INFO:  40% (16.2 GiB of 40.0 GiB) in 2m 23s, read: 550.9 MiB/s, write: 41.1 MiB/s
+2026-12-25 20:32:46 INFO:  42% (16.9 GiB of 40.0 GiB) in 2m 26s, read: 217.9 MiB/s, write: 65.5 MiB/s
+2026-12-25 20:32:49 INFO:  48% (19.5 GiB of 40.0 GiB) in 2m 29s, read: 899.8 MiB/s, write: 10.7 KiB/s
+2026-12-25 20:32:52 INFO:  55% (22.3 GiB of 40.0 GiB) in 2m 32s, read: 969.7 MiB/s, write: 2.7 KiB/s
+2026-12-25 20:32:55 INFO:  58% (23.6 GiB of 40.0 GiB) in 2m 35s, read: 415.7 MiB/s, write: 0 B/s
+2026-12-25 20:32:58 INFO:  67% (27.0 GiB of 40.0 GiB) in 2m 38s, read: 1.2 GiB/s, write: 2.7 KiB/s
+2026-12-25 20:33:01 INFO:  76% (30.4 GiB of 40.0 GiB) in 2m 41s, read: 1.1 GiB/s, write: 2.7 KiB/s
+2026-12-25 20:33:04 INFO:  83% (33.6 GiB of 40.0 GiB) in 2m 44s, read: 1.1 GiB/s, write: 12.0 KiB/s
+2026-12-25 20:33:07 INFO:  95% (38.0 GiB of 40.0 GiB) in 2m 47s, read: 1.5 GiB/s, write: 5.3 KiB/s
+2026-12-25 20:33:09 INFO: 100% (40.0 GiB of 40.0 GiB) in 2m 49s, read: 1019.5 MiB/s, write: 4.0 KiB/s
+2026-12-25 20:33:09 INFO: backup is sparse: 33.53 GiB (83%) total zero data
+2026-12-25 20:33:09 INFO: transferred 40.00 GiB in 169 seconds (242.4 MiB/s)
+2026-12-25 20:33:09 INFO: stopping kvm after backup task
+2026-12-25 20:33:11 INFO: archive file size: 3.14GB
+2026-12-25 20:33:11 INFO: Finished Backup of VM 101 (00:02:55)

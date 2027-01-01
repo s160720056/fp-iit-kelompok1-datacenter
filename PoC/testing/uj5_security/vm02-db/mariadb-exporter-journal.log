@@ -1,0 +1,102 @@
+Dec 30 16:34:21 vm02-db mariadbd[1508]: 2026-12-30 16:34:21 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+Dec 30 16:34:21 vm02-db mariadbd[1508]: 2026-12-30 16:34:21 0 [Note] InnoDB: Shutdown completed; log sequence number 448775075; transaction id 691905
+Dec 30 16:34:21 vm02-db mariadbd[1508]: 2026-12-30 16:34:21 0 [Note] /usr/sbin/mariadbd: Shutdown complete
+Dec 30 16:34:21 vm02-db systemd[1]: mariadb.service: Deactivated successfully.
+Dec 30 16:34:21 vm02-db systemd[1]: Stopped mariadb.service - MariaDB 11.8.6 database server.
+Dec 30 16:34:21 vm02-db systemd[1]: mariadb.service: Consumed 3.318s CPU time over 1h 28min 7.833s wall clock time, 187.1M memory peak.
+-- Boot fb556f29e3ec47ca8c200d02d5375d35 --
+Dec 31 11:48:47 vm02-db systemd[1]: Started prometheus-mysqld-exporter.service - Prometheus exporter for MySQL server.
+Dec 31 11:48:48 vm02-db systemd[1]: Starting mariadb.service - MariaDB 11.8.6 database server...
+Dec 31 11:48:49 vm02-db prometheus-mysqld-exporter[1015]: time=2026-12-31T11:48:49.816Z level=INFO source=mysqld_exporter.go:262 msg="Starting mysqld_exporter" version="(version=0.18.0, branch=debian/sid, revision=0.18.0-1)"
+Dec 31 11:48:49 vm02-db prometheus-mysqld-exporter[1015]: time=2026-12-31T11:48:49.816Z level=INFO source=mysqld_exporter.go:263 msg="Build context" build_context="(go=go1.25.0, platform=linux/amd64, user=team+pkg-go@tracker.debian.org, date=20260105-12:03:37, tags=unknown)"
+Dec 31 11:48:50 vm02-db prometheus-mysqld-exporter[1015]: time=2026-12-31T11:48:50.196Z level=INFO source=mysqld_exporter.go:275 msg="Scraper enabled" scraper=global_status
+Dec 31 11:48:50 vm02-db prometheus-mysqld-exporter[1015]: time=2026-12-31T11:48:50.196Z level=INFO source=mysqld_exporter.go:275 msg="Scraper enabled" scraper=global_variables
+Dec 31 11:48:50 vm02-db prometheus-mysqld-exporter[1015]: time=2026-12-31T11:48:50.196Z level=INFO source=mysqld_exporter.go:275 msg="Scraper enabled" scraper=info_schema.innodb_cmp
+Dec 31 11:48:50 vm02-db prometheus-mysqld-exporter[1015]: time=2026-12-31T11:48:50.196Z level=INFO source=mysqld_exporter.go:275 msg="Scraper enabled" scraper=info_schema.innodb_cmpmem
+Dec 31 11:48:50 vm02-db prometheus-mysqld-exporter[1015]: time=2026-12-31T11:48:50.196Z level=INFO source=mysqld_exporter.go:275 msg="Scraper enabled" scraper=info_schema.query_response_time
+Dec 31 11:48:50 vm02-db prometheus-mysqld-exporter[1015]: time=2026-12-31T11:48:50.196Z level=INFO source=mysqld_exporter.go:275 msg="Scraper enabled" scraper=slave_status
+Dec 31 11:48:50 vm02-db prometheus-mysqld-exporter[1015]: time=2026-12-31T11:48:50.197Z level=INFO source=tls_config.go:360 msg="Listening on" address=10.10.10.12:9104
+Dec 31 11:48:50 vm02-db prometheus-mysqld-exporter[1015]: time=2026-12-31T11:48:50.197Z level=INFO source=tls_config.go:363 msg="TLS is disabled." http2=false address=10.10.10.12:9104
+Dec 31 11:48:51 vm02-db (mariadbd)[1510]: mariadb.service: Referenced but unset environment variable evaluates to an empty string: MYSQLD_OPTS, _WSREP_NEW_CLUSTER
+Dec 31 11:48:53 vm02-db mariadbd[1510]: 2026-12-31 11:48:53 0 [Note] Starting MariaDB 11.8.6-MariaDB-5ubuntu0.1 from Ubuntu source revision 9bfea48ce1214cc4470f6f6f8a4e30352cef84e7 server_uid bPNGU7JR9HUuXhCQobiKy6gWzIc= as process 1510
+Dec 31 11:48:56 vm02-db mariadbd[1510]: 2026-12-31 11:48:56 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+Dec 31 11:48:56 vm02-db mariadbd[1510]: 2026-12-31 11:48:56 0 [Note] InnoDB: Number of transaction pools: 1
+Dec 31 11:48:56 vm02-db mariadbd[1510]: 2026-12-31 11:48:56 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+Dec 31 11:48:56 vm02-db mariadbd[1510]: 2026-12-31 11:48:56 0 [Note] InnoDB: Using io_uring
+Dec 31 11:48:56 vm02-db mariadbd[1510]: 2026-12-31 11:48:56 0 [Note] InnoDB: innodb_buffer_pool_size_max=512m, innodb_buffer_pool_size=512m
+Dec 31 11:48:56 vm02-db mariadbd[1510]: 2026-12-31 11:48:56 0 [Note] InnoDB: Initialized memory pressure event listener
+Dec 31 11:48:56 vm02-db mariadbd[1510]: 2026-12-31 11:48:56 0 [Note] InnoDB: Completed initialization of buffer pool
+Dec 31 11:48:56 vm02-db mariadbd[1510]: 2026-12-31 11:48:56 0 [Note] InnoDB: File system buffers for log disabled (block size=512 bytes)
+Dec 31 11:48:58 vm02-db mariadbd[1510]: 2026-12-31 11:48:58 0 [Note] InnoDB: End of log at LSN=448775075
+Dec 31 11:48:59 vm02-db mariadbd[1510]: 2026-12-31 11:48:59 0 [Note] InnoDB: Opened 3 undo tablespaces
+Dec 31 11:48:59 vm02-db mariadbd[1510]: 2026-12-31 11:48:59 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+Dec 31 11:48:59 vm02-db mariadbd[1510]: 2026-12-31 11:48:59 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+Dec 31 11:48:59 vm02-db mariadbd[1510]: 2026-12-31 11:48:59 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+Dec 31 11:48:59 vm02-db mariadbd[1510]: 2026-12-31 11:48:59 0 [Note] InnoDB: log sequence number 448775075; transaction id 691891
+Dec 31 11:48:59 vm02-db mariadbd[1510]: 2026-12-31 11:48:59 0 [Note] Plugin 'FEEDBACK' is disabled.
+Dec 31 11:48:59 vm02-db mariadbd[1510]: 2026-12-31 11:48:59 0 [Note] Plugin 'wsrep-provider' is disabled.
+Dec 31 11:48:59 vm02-db mariadbd[1510]: 2026-12-31 11:48:59 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mariadb/ib_buffer_pool
+Dec 31 11:49:00 vm02-db mariadbd[1510]: 2026-12-31 11:49:00 0 [Note] Server socket created on IP: '10.10.10.12', port: '3306'.
+Dec 31 11:49:03 vm02-db mariadbd[1510]: 2026-12-31 11:49:03 0 [Note] mariadbd: Event Scheduler: Loaded 0 events
+Dec 31 11:49:03 vm02-db mariadbd[1510]: 2026-12-31 11:49:03 0 [Note] /usr/sbin/mariadbd: ready for connections.
+Dec 31 11:49:03 vm02-db mariadbd[1510]: Version: '11.8.6-MariaDB-5ubuntu0.1 from Ubuntu'  socket: '/run/mysqld/mysqld.sock'  port: 3306  -- Please help get to 10k stars at https://github.com/MariaDB/Server
+Dec 31 11:49:03 vm02-db systemd[1]: Started mariadb.service - MariaDB 11.8.6 database server.
+Dec 31 11:49:03 vm02-db /etc/mysql/debian-start[1626]: Upgrading MariaDB tables if necessary.
+Dec 31 11:49:03 vm02-db /etc/mysql/debian-start[1637]: Checking for insecure root accounts.
+Dec 31 11:49:07 vm02-db mariadbd[1510]: 2026-12-31 11:49:07 0 [Note] InnoDB: Buffer pool(s) load completed at 261231 11:49:07
+Jan 01 02:43:48 vm02-db mariadbd[1510]: 2027-01-01  2:43:47 0 [Note] /usr/sbin/mariadbd (initiated by: unknown): Normal shutdown
+Jan 01 02:43:48 vm02-db mariadbd[1510]: 2027-01-01  2:43:47 0 [Note] InnoDB: FTS optimize thread exiting.
+Jan 01 02:43:47 vm02-db systemd[1]: Stopping mariadb.service - MariaDB 11.8.6 database server...
+Jan 01 02:43:47 vm02-db systemd[1]: Stopping prometheus-mysqld-exporter.service - Prometheus exporter for MySQL server...
+Jan 01 02:43:47 vm02-db systemd[1]: prometheus-mysqld-exporter.service: Deactivated successfully.
+Jan 01 02:43:47 vm02-db systemd[1]: Stopped prometheus-mysqld-exporter.service - Prometheus exporter for MySQL server.
+Jan 01 02:43:47 vm02-db systemd[1]: prometheus-mysqld-exporter.service: Consumed 42.302s CPU time over 14h 55min 231ms wall clock time, 22M memory peak.
+Jan 01 02:43:52 vm02-db mariadbd[1510]: 2027-01-01  2:43:52 0 [Note] InnoDB: Starting shutdown...
+Jan 01 02:43:52 vm02-db mariadbd[1510]: 2027-01-01  2:43:52 0 [Note] InnoDB: Dumping buffer pool(s) to /var/lib/mariadb/ib_buffer_pool
+Jan 01 02:43:52 vm02-db mariadbd[1510]: 2027-01-01  2:43:52 0 [Note] InnoDB: Buffer pool(s) dump completed at 270101  2:43:52
+Jan 01 02:43:53 vm02-db mariadbd[1510]: 2027-01-01  2:43:53 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+Jan 01 02:43:53 vm02-db mariadbd[1510]: 2027-01-01  2:43:53 0 [Note] InnoDB: Shutdown completed; log sequence number 448806993; transaction id 692441
+Jan 01 02:43:53 vm02-db mariadbd[1510]: 2027-01-01  2:43:53 0 [Note] /usr/sbin/mariadbd: Shutdown complete
+Jan 01 02:43:53 vm02-db systemd[1]: mariadb.service: Deactivated successfully.
+Jan 01 02:43:53 vm02-db systemd[1]: Stopped mariadb.service - MariaDB 11.8.6 database server.
+Jan 01 02:43:53 vm02-db systemd[1]: mariadb.service: Consumed 24.544s CPU time over 14h 55min 4.632s wall clock time, 310.9M memory peak.
+-- Boot 7a2a6fbc0e7b42dfbfb77c154508099c --
+Jan 01 15:04:14 vm02-db systemd[1]: Started prometheus-mysqld-exporter.service - Prometheus exporter for MySQL server.
+Jan 01 15:04:16 vm02-db systemd[1]: Starting mariadb.service - MariaDB 11.8.6 database server...
+Jan 01 15:04:17 vm02-db prometheus-mysqld-exporter[1044]: time=2027-01-01T15:04:17.110Z level=INFO source=mysqld_exporter.go:262 msg="Starting mysqld_exporter" version="(version=0.18.0, branch=debian/sid, revision=0.18.0-1)"
+Jan 01 15:04:17 vm02-db prometheus-mysqld-exporter[1044]: time=2027-01-01T15:04:17.110Z level=INFO source=mysqld_exporter.go:263 msg="Build context" build_context="(go=go1.25.0, platform=linux/amd64, user=team+pkg-go@tracker.debian.org, date=20260105-12:03:37, tags=unknown)"
+Jan 01 15:04:17 vm02-db prometheus-mysqld-exporter[1044]: time=2027-01-01T15:04:17.137Z level=INFO source=mysqld_exporter.go:275 msg="Scraper enabled" scraper=global_status
+Jan 01 15:04:17 vm02-db prometheus-mysqld-exporter[1044]: time=2027-01-01T15:04:17.137Z level=INFO source=mysqld_exporter.go:275 msg="Scraper enabled" scraper=global_variables
+Jan 01 15:04:17 vm02-db prometheus-mysqld-exporter[1044]: time=2027-01-01T15:04:17.137Z level=INFO source=mysqld_exporter.go:275 msg="Scraper enabled" scraper=info_schema.innodb_cmp
+Jan 01 15:04:17 vm02-db prometheus-mysqld-exporter[1044]: time=2027-01-01T15:04:17.137Z level=INFO source=mysqld_exporter.go:275 msg="Scraper enabled" scraper=info_schema.innodb_cmpmem
+Jan 01 15:04:17 vm02-db prometheus-mysqld-exporter[1044]: time=2027-01-01T15:04:17.137Z level=INFO source=mysqld_exporter.go:275 msg="Scraper enabled" scraper=info_schema.query_response_time
+Jan 01 15:04:17 vm02-db prometheus-mysqld-exporter[1044]: time=2027-01-01T15:04:17.137Z level=INFO source=mysqld_exporter.go:275 msg="Scraper enabled" scraper=slave_status
+Jan 01 15:04:17 vm02-db prometheus-mysqld-exporter[1044]: time=2027-01-01T15:04:17.138Z level=INFO source=tls_config.go:360 msg="Listening on" address=10.10.10.12:9104
+Jan 01 15:04:17 vm02-db prometheus-mysqld-exporter[1044]: time=2027-01-01T15:04:17.138Z level=INFO source=tls_config.go:363 msg="TLS is disabled." http2=false address=10.10.10.12:9104
+Jan 01 15:04:18 vm02-db (mariadbd)[1310]: mariadb.service: Referenced but unset environment variable evaluates to an empty string: MYSQLD_OPTS, _WSREP_NEW_CLUSTER
+Jan 01 15:04:20 vm02-db mariadbd[1310]: 2027-01-01 15:04:20 0 [Note] Starting MariaDB 11.8.6-MariaDB-5ubuntu0.1 from Ubuntu source revision 9bfea48ce1214cc4470f6f6f8a4e30352cef84e7 server_uid bPNGU7JR9HUuXhCQobiKy6gWzIc= as process 1310
+Jan 01 15:04:22 vm02-db mariadbd[1310]: 2027-01-01 15:04:22 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+Jan 01 15:04:22 vm02-db mariadbd[1310]: 2027-01-01 15:04:22 0 [Note] InnoDB: Number of transaction pools: 1
+Jan 01 15:04:22 vm02-db mariadbd[1310]: 2027-01-01 15:04:22 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+Jan 01 15:04:22 vm02-db mariadbd[1310]: 2027-01-01 15:04:22 0 [Note] InnoDB: Using io_uring
+Jan 01 15:04:22 vm02-db mariadbd[1310]: 2027-01-01 15:04:22 0 [Note] InnoDB: innodb_buffer_pool_size_max=512m, innodb_buffer_pool_size=512m
+Jan 01 15:04:22 vm02-db mariadbd[1310]: 2027-01-01 15:04:22 0 [Note] InnoDB: Initialized memory pressure event listener
+Jan 01 15:04:22 vm02-db mariadbd[1310]: 2027-01-01 15:04:22 0 [Note] InnoDB: Completed initialization of buffer pool
+Jan 01 15:04:22 vm02-db mariadbd[1310]: 2027-01-01 15:04:22 0 [Note] InnoDB: File system buffers for log disabled (block size=512 bytes)
+Jan 01 15:04:25 vm02-db mariadbd[1310]: 2027-01-01 15:04:25 0 [Note] InnoDB: End of log at LSN=448806993
+Jan 01 15:04:25 vm02-db mariadbd[1310]: 2027-01-01 15:04:25 0 [Note] InnoDB: Opened 3 undo tablespaces
+Jan 01 15:04:25 vm02-db mariadbd[1310]: 2027-01-01 15:04:25 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+Jan 01 15:04:25 vm02-db mariadbd[1310]: 2027-01-01 15:04:25 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+Jan 01 15:04:25 vm02-db mariadbd[1310]: 2027-01-01 15:04:25 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+Jan 01 15:04:25 vm02-db mariadbd[1310]: 2027-01-01 15:04:25 0 [Note] InnoDB: log sequence number 448806993; transaction id 692442
+Jan 01 15:04:25 vm02-db mariadbd[1310]: 2027-01-01 15:04:25 0 [Note] Plugin 'FEEDBACK' is disabled.
+Jan 01 15:04:25 vm02-db mariadbd[1310]: 2027-01-01 15:04:25 0 [Note] Plugin 'wsrep-provider' is disabled.
+Jan 01 15:04:25 vm02-db mariadbd[1310]: 2027-01-01 15:04:25 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mariadb/ib_buffer_pool
+Jan 01 15:04:27 vm02-db mariadbd[1310]: 2027-01-01 15:04:27 0 [Note] Server socket created on IP: '10.10.10.12', port: '3306'.
+Jan 01 15:04:28 vm02-db mariadbd[1310]: 2027-01-01 15:04:28 0 [Note] mariadbd: Event Scheduler: Loaded 0 events
+Jan 01 15:04:29 vm02-db mariadbd[1310]: 2027-01-01 15:04:29 0 [Note] /usr/sbin/mariadbd: ready for connections.
+Jan 01 15:04:29 vm02-db mariadbd[1310]: Version: '11.8.6-MariaDB-5ubuntu0.1 from Ubuntu'  socket: '/run/mysqld/mysqld.sock'  port: 3306  -- Please help get to 10k stars at https://github.com/MariaDB/Server
+Jan 01 15:04:29 vm02-db systemd[1]: Started mariadb.service - MariaDB 11.8.6 database server.
+Jan 01 15:04:29 vm02-db /etc/mysql/debian-start[1623]: Upgrading MariaDB tables if necessary.
+Jan 01 15:04:30 vm02-db /etc/mysql/debian-start[1633]: Checking for insecure root accounts.
+Jan 01 15:04:32 vm02-db mariadbd[1310]: 2027-01-01 15:04:32 0 [Note] InnoDB: Buffer pool(s) load completed at 270101 15:04:32

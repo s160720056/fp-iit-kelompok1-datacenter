@@ -1,0 +1,225 @@
+=== LIST BOOTS ===
+IDX BOOT ID                          FIRST ENTRY                 LAST ENTRY
+-10 7196c096c90c48a8a324383c93c30e36 Fri 2026-12-25 06:48:08 UTC Fri 2026-12-25 06:52:22 UTC
+ -9 46366f1c53e34073a30bdbadc270134a Fri 2026-12-25 06:59:52 UTC Fri 2026-12-25 13:25:52 UTC
+ -8 5bb9225a8bd8416bb81590fb8d2204de Sun 2026-12-27 07:08:25 UTC Sun 2026-12-27 11:33:23 UTC
+ -7 c54b92f3ae2041e0a6f29bf304a5be73 Sun 2026-12-27 13:19:01 UTC Sun 2026-12-27 16:06:23 UTC
+ -6 a0acb3c33621493b893e59761efeea5a Mon 2026-12-28 10:30:08 UTC Mon 2026-12-28 15:57:33 UTC
+ -5 6f7f4ea21a6041fd80a26aeb3ba93822 Tue 2026-12-29 12:04:49 UTC Tue 2026-12-29 16:51:51 UTC
+ -4 eec076091c2743e0a2f272e21a700953 Tue 2026-12-29 16:52:11 UTC Tue 2026-12-29 18:01:42 UTC
+ -3 2285878997c9468086e63cfaf42d840a Wed 2026-12-30 12:13:07 UTC Wed 2026-12-30 14:32:28 UTC
+ -2 f21f0d7c7cab43e3b5a6b0850c825b43 Wed 2026-12-30 15:05:25 UTC Wed 2026-12-30 16:35:11 UTC
+ -1 ea9f060e87574ffabef19019031db7c3 Thu 2026-12-31 11:48:29 UTC Fri 2027-01-01 02:44:47 UTC
+  0 3498a8c8cd8a4d628709ab8f65446263 Fri 2027-01-01 15:02:28 UTC Fri 2027-01-01 15:13:27 UTC
+=== EVENT MEMORY PRESSURE / OOM / TSDB (28-30 DES 2026) ===
+Dec 29 16:53:16 vm03-mon prometheus[1058]: ts=2026-12-29T16:53:16.104Z caller=head.go:793 level=info component=tsdb msg="WAL segment loaded" segment=20 maxSegment=21
+Dec 29 16:53:16 vm03-mon prometheus[1058]: ts=2026-12-29T16:53:16.104Z caller=head.go:793 level=info component=tsdb msg="WAL segment loaded" segment=21 maxSegment=21
+Dec 29 16:53:16 vm03-mon prometheus[1058]: ts=2026-12-29T16:53:16.104Z caller=head.go:830 level=info component=tsdb msg="WAL replay completed" checkpoint_replay_duration=7.234369679s wal_replay_duration=10.228141816s wbl_replay_duration=110ns chunk_snapshot_load_duration=0s mmap_chunk_replay_duration=62.842643ms total_replay_duration=17.525566333s
+Dec 29 16:54:15 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 800ms CPU time over 1min 33.031s wall clock time, 109.3M memory peak, 8.9M memory swap peak.
+Dec 29 16:54:57 vm03-mon grafana[1132]: t=2026-12-29T16:54:57.715625093Z level=info caller=logger.go:218 time=2026-12-29T16:54:57.715616456Z msg="start concurrent job driver" logger=concurrent-job-driver num_drivers=3 job_timeout=20m0s lease_renewal_interval=20s
+Dec 29 16:56:12 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 29 16:56:14 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 29 17:00:18 vm03-mon prometheus[1058]: ts=2026-12-29T17:00:18.182Z caller=compact.go:576 level=info component=tsdb msg="write block" mint=1798552800000 maxt=1798560000000 ulid=01MB1BXBD4GWTWB2NG3JN3XG0T duration=12.258325426s ooo=false
+Dec 29 17:00:22 vm03-mon prometheus[1058]: ts=2026-12-29T17:00:22.395Z caller=head.go:1355 level=info component=tsdb msg="Head GC completed" caller=truncateMemory duration=4.102476392s
+Dec 29 17:00:23 vm03-mon prometheus[1058]: ts=2026-12-29T17:00:23.047Z caller=checkpoint.go:101 level=info component=tsdb msg="Creating checkpoint" from_segment=18 to_segment=19 mint=1798560000000
+Dec 29 17:00:25 vm03-mon prometheus[1058]: ts=2026-12-29T17:00:25.373Z caller=head.go:1317 level=info component=tsdb msg="WAL checkpoint complete" first=18 last=19 duration=2.803578041s
+Dec 29 17:00:27 vm03-mon prometheus[1058]: ts=2026-12-29T17:00:27.350Z caller=compact.go:514 level=info component=tsdb msg="compact blocks" count=2 mint=1798459202105 maxt=1798473600000 ulid=01MB1BXYE4XN5A4QEZSFY2XA83 sources="[01MAYJMXYJJ6Q5JSPJY5M8ZWH9 01MB0V4QPP34A6AA69XB6YBNGA]" duration=1.937673345s
+Dec 29 17:07:53 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 691ms CPU time over 3.019s wall clock time, 105.8M memory peak.
+Dec 29 17:22:53 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 705ms CPU time over 3.221s wall clock time, 107.3M memory peak.
+Dec 29 17:24:07 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 29 17:37:53 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 724ms CPU time over 3.344s wall clock time, 106.7M memory peak.
+Dec 29 17:52:53 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 718ms CPU time over 2.963s wall clock time, 107.6M memory peak.
+Dec 29 18:00:56 vm03-mon systemd[1]: session-1.scope: Consumed 1.317s CPU time over 1h 5min 45.253s wall clock time, 120.8M memory peak, 2.7M memory swap peak.
+Dec 29 18:01:07 vm03-mon systemd[1]: user-1000.slice: Consumed 1.520s CPU time over 1h 5min 58.835s wall clock time, 132M memory peak, 2.7M memory swap peak.
+Dec 29 18:01:12 vm03-mon systemd[1]: prometheus-node-exporter.service: Consumed 11.767s CPU time over 1h 8min 28.352s wall clock time, 24.6M memory peak, 1.5M memory swap peak.
+Dec 29 18:01:29 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 29 18:01:31 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 29 18:01:31 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 29 18:01:31 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 29 18:01:32 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 29 18:01:32 vm03-mon systemd[1]: grafana-server.service: Main process exited, code=killed, status=9/KILL
+Dec 29 18:01:32 vm03-mon systemd[1]: grafana-server.service: Consumed 32.784s CPU time over 1h 8min 48.964s wall clock time, 599.1M memory peak, 204M memory swap peak.
+Dec 29 18:01:35 vm03-mon systemd[1]: dracut-shutdown.service: Consumed 717ms CPU time over 1h 8min 52.891s wall clock time, 194.3M memory peak.
+Dec 29 18:01:41 vm03-mon systemd[1]: prometheus.service: Consumed 7.684s CPU time over 1h 8min 58.689s wall clock time, 193.4M memory peak, 54.4M memory swap peak.
+Dec 29 18:01:41 vm03-mon systemd[1]: user.slice: Consumed 1.520s CPU time over 1h 9min 21.602s wall clock time, 132M memory peak, 2.7M memory swap peak.
+Dec 29 18:01:41 vm03-mon systemd[1]: systemd-ask-password-wall.path: Deactivated successfully.
+Dec 29 18:01:41 vm03-mon systemd[1]: Stopped systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+Dec 30 12:13:07 vm00-before kernel: SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+Dec 30 12:13:07 vm00-before kernel: x86/fpu: Enabled xstate features 0x1a07, context size is 880 bytes, using 'compacted' format.
+Dec 30 12:13:14 vm03-mon systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+Dec 30 12:13:18 vm03-mon systemd[1]: Starting ufw.service - Uncomplicated firewall...
+Dec 30 12:13:19 vm03-mon systemd[1]: Finished ufw.service - Uncomplicated firewall.
+Dec 30 12:13:40 vm03-mon prometheus[1066]: ts=2026-12-30T12:13:40.310Z caller=head.go:626 level=info component=tsdb msg="Replaying on-disk memory mappable chunks if any"
+Dec 30 12:13:53 vm03-mon prometheus[1066]: ts=2026-12-30T12:13:53.528Z caller=head.go:713 level=info component=tsdb msg="On-disk memory mappable chunks replay completed" duration=12.614987596s
+Dec 30 12:13:53 vm03-mon prometheus[1066]: ts=2026-12-30T12:13:53.731Z caller=head.go:721 level=info component=tsdb msg="Replaying WAL, this may take a while"
+Dec 30 12:13:56 vm03-mon prometheus[1066]: ts=2026-12-30T12:13:56.944Z caller=head.go:758 level=info component=tsdb msg="WAL checkpoint loaded"
+Dec 30 12:13:58 vm03-mon prometheus[1066]: ts=2026-12-30T12:13:58.620Z caller=head.go:793 level=info component=tsdb msg="WAL segment loaded" segment=20 maxSegment=23
+Dec 30 12:13:59 vm03-mon prometheus[1066]: ts=2026-12-30T12:13:59.005Z caller=head.go:793 level=info component=tsdb msg="WAL segment loaded" segment=21 maxSegment=23
+Dec 30 12:14:00 vm03-mon prometheus[1066]: ts=2026-12-30T12:14:00.383Z caller=head.go:793 level=info component=tsdb msg="WAL segment loaded" segment=22 maxSegment=23
+Dec 30 12:14:00 vm03-mon prometheus[1066]: ts=2026-12-30T12:14:00.383Z caller=head.go:793 level=info component=tsdb msg="WAL segment loaded" segment=23 maxSegment=23
+Dec 30 12:14:00 vm03-mon prometheus[1066]: ts=2026-12-30T12:14:00.383Z caller=head.go:830 level=info component=tsdb msg="WAL replay completed" checkpoint_replay_duration=3.213413982s wal_replay_duration=3.438972077s wbl_replay_duration=240ns chunk_snapshot_load_duration=0s mmap_chunk_replay_duration=12.614987596s total_replay_duration=19.536854632s
+Dec 30 12:14:20 vm03-mon prometheus[1066]: ts=2026-12-30T12:14:20.292Z caller=compact.go:576 level=info component=tsdb msg="write block" mint=1798560000000 maxt=1798567200000 ulid=01MB3DYM1XJEWC9CSP2BJTCA5E duration=6.726513548s ooo=false
+Dec 30 12:14:21 vm03-mon prometheus[1066]: ts=2026-12-30T12:14:21.422Z caller=head.go:1355 level=info component=tsdb msg="Head GC completed" caller=truncateMemory duration=58.885408ms
+Dec 30 12:14:26 vm03-mon prometheus[1066]: ts=2026-12-30T12:14:26.166Z caller=compact.go:576 level=info component=tsdb msg="write block" mint=1798567205361 maxt=1798574400000 ulid=01MB3DYVRB8B787SEG76BG2Q1F duration=4.714989063s ooo=false
+Dec 30 12:14:26 vm03-mon prometheus[1066]: ts=2026-12-30T12:14:26.177Z caller=head.go:1355 level=info component=tsdb msg="Head GC completed" caller=truncateMemory duration=9.768166ms
+Dec 30 12:14:26 vm03-mon prometheus[1066]: ts=2026-12-30T12:14:26.177Z caller=checkpoint.go:101 level=info component=tsdb msg="Creating checkpoint" from_segment=20 to_segment=21 mint=1798574400000
+Dec 30 12:14:29 vm03-mon prometheus[1066]: ts=2026-12-30T12:14:29.441Z caller=head.go:1317 level=info component=tsdb msg="WAL checkpoint complete" first=20 last=21 duration=3.26353763s
+Dec 30 12:15:06 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 820ms CPU time over 1min 45.567s wall clock time, 100.1M memory peak, 9M memory swap peak.
+Dec 30 12:15:10 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 12:20:07 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 12:21:19 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 12:21:21 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 12:23:20 vm03-mon systemd-resolved[573]: Under memory pressure, flushing caches.
+Dec 30 12:23:21 vm03-mon systemd-resolved[573]: Under memory pressure, flushing caches.
+Dec 30 12:24:27 vm03-mon systemd[1]: apt-daily-upgrade.service: Consumed 9.983s CPU time over 7min 54.451s wall clock time, 299M memory peak, 75.7M memory swap peak.
+Dec 30 12:28:18 vm03-mon grafana[1142]: t=2026-12-30T12:28:18.641076858Z level=info caller=logger.go:218 time=2026-12-30T12:28:18.641061288Z msg="start concurrent job driver" logger=concurrent-job-driver num_drivers=3 job_timeout=20m0s lease_renewal_interval=20s
+Dec 30 12:28:28 vm03-mon grafana[1142]: logger=plugin.backgroundinstaller t=2026-12-30T12:28:28.123228316Z level=error msg="Failed to get plugin info" pluginId=elasticsearch error="Get \"https://grafana.com/api/plugins/elasticsearch/versions\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
+Dec 30 12:28:39 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 12:28:40 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 12:28:51 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 732ms CPU time over 31.233s wall clock time, 118.2M memory peak.
+Dec 30 12:29:19 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 12:43:36 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 700ms CPU time over 4.374s wall clock time, 122.8M memory peak.
+Dec 30 13:01:50 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 13:02:00 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 13:02:02 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 13:02:33 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 770ms CPU time over 4min 1.173s wall clock time, 126.3M memory peak, 88K memory swap peak.
+Dec 30 13:13:50 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 671ms CPU time over 3.197s wall clock time, 114M memory peak.
+Dec 30 13:25:37 vm03-mon systemd[1]: user-1000.slice: Consumed 1.072s CPU time over 1h 2min 44.954s wall clock time, 74.4M memory peak, 7.5M memory swap peak.
+Dec 30 13:29:05 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 694ms CPU time over 3.818s wall clock time, 123.4M memory peak.
+Dec 30 13:44:21 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 682ms CPU time over 3.916s wall clock time, 116.3M memory peak.
+Dec 30 13:44:22 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 13:44:23 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 13:45:52 vm03-mon systemd[1]: apt-daily.service: Consumed 5.394s CPU time over 35.797s wall clock time, 274.9M memory peak.
+Dec 30 13:59:20 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 694ms CPU time over 2.940s wall clock time, 103.7M memory peak.
+Dec 30 14:14:21 vm03-mon prometheus[1066]: ts=2026-12-30T14:14:21.365Z caller=compact.go:567 level=info component=tsdb msg="write block resulted in empty block" mint=1798629254643 maxt=1798632000000 duration=4.189937713s
+Dec 30 14:14:23 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 14:14:24 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 696ms CPU time over 7.685s wall clock time, 112.3M memory peak.
+Dec 30 14:14:25 vm03-mon prometheus[1066]: ts=2026-12-30T14:14:25.301Z caller=head.go:1355 level=info component=tsdb msg="Head GC completed" caller=truncateMemory duration=3.263991593s
+Dec 30 14:14:25 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 14:16:54 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 14:16:54 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 14:17:05 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 14:20:04 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 14:29:20 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 682ms CPU time over 3.442s wall clock time, 123.8M memory peak.
+Dec 30 14:32:04 vm03-mon systemd[1]: prometheus-node-exporter.service: Consumed 22.644s CPU time over 2h 18min 43.192s wall clock time, 25.5M memory peak, 4.8M memory swap peak.
+Dec 30 14:32:09 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 14:32:13 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 14:32:16 vm03-mon systemd[1]: user@1000.service: Main process exited, code=killed, status=9/KILL
+Dec 30 14:32:19 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 14:32:18 vm03-mon systemd[1]: grafana-server.service: Main process exited, code=killed, status=9/KILL
+Dec 30 14:32:18 vm03-mon systemd[1]: grafana-server.service: Consumed 57.847s CPU time over 2h 18min 58.359s wall clock time, 612.6M memory peak, 241.8M memory swap peak.
+Dec 30 14:32:18 vm03-mon systemd[1]: user-1000.slice: Consumed 658ms CPU time over 30min 47.914s wall clock time, 71.3M memory peak, 6.9M memory swap peak.
+Dec 30 14:32:20 vm03-mon systemd[1]: snapd.service: Consumed 2.163s CPU time over 2h 19min 464ms wall clock time, 54.3M memory peak, 14.5M memory swap peak.
+Dec 30 14:32:21 vm03-mon systemd-journald[526]: Under memory pressure, flushing caches.
+Dec 30 14:32:21 vm03-mon systemd[1]: prometheus.service: Consumed 13.144s CPU time over 2h 19min 1.445s wall clock time, 190.6M memory peak, 57.4M memory swap peak.
+Dec 30 14:32:24 vm03-mon systemd[1]: dracut-shutdown.service: Consumed 684ms CPU time over 2h 19min 4.503s wall clock time, 181.3M memory peak.
+Dec 30 14:32:25 vm03-mon systemd[1]: fwupd.service: Consumed 1.076s CPU time over 1h 35min 36.659s wall clock time, 228M memory peak, 5.8M memory swap peak.
+Dec 30 14:32:25 vm03-mon systemd[1]: user.slice: Consumed 1.731s CPU time over 2h 19min 11.219s wall clock time, 74.4M memory peak, 7.5M memory swap peak.
+Dec 30 14:32:25 vm03-mon systemd[1]: systemd-ask-password-wall.path: Deactivated successfully.
+Dec 30 14:32:25 vm03-mon systemd[1]: Stopped systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+Dec 30 15:05:25 vm00-before kernel: SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+Dec 30 15:05:25 vm00-before kernel: x86/fpu: Enabled xstate features 0x1a07, context size is 880 bytes, using 'compacted' format.
+Dec 30 15:06:16 vm03-mon systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+Dec 30 15:06:43 vm03-mon systemd[1]: Starting ufw.service - Uncomplicated firewall...
+Dec 30 15:06:47 vm03-mon systemd[1]: Finished ufw.service - Uncomplicated firewall.
+Dec 30 15:07:06 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 721ms CPU time over 19.814s wall clock time, 114.7M memory peak.
+Dec 30 15:07:07 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:07.754Z caller=head.go:626 level=info component=tsdb msg="Replaying on-disk memory mappable chunks if any"
+Dec 30 15:07:08 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:08.191Z caller=head.go:713 level=info component=tsdb msg="On-disk memory mappable chunks replay completed" duration=436.911441ms
+Dec 30 15:07:08 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:08.191Z caller=head.go:721 level=info component=tsdb msg="Replaying WAL, this may take a while"
+Dec 30 15:07:08 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:08.260Z caller=head.go:758 level=info component=tsdb msg="WAL checkpoint loaded"
+Dec 30 15:07:08 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:08.916Z caller=head.go:793 level=info component=tsdb msg="WAL segment loaded" segment=22 maxSegment=26
+Dec 30 15:07:08 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:08.978Z caller=head.go:793 level=info component=tsdb msg="WAL segment loaded" segment=23 maxSegment=26
+Dec 30 15:07:11 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:10.791Z caller=head.go:793 level=info component=tsdb msg="WAL segment loaded" segment=24 maxSegment=26
+Dec 30 15:07:14 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:14.402Z caller=head.go:793 level=info component=tsdb msg="WAL segment loaded" segment=25 maxSegment=26
+Dec 30 15:07:14 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:14.402Z caller=head.go:793 level=info component=tsdb msg="WAL segment loaded" segment=26 maxSegment=26
+Dec 30 15:07:14 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:14.402Z caller=head.go:830 level=info component=tsdb msg="WAL replay completed" checkpoint_replay_duration=68.830369ms wal_replay_duration=6.142780183s wbl_replay_duration=130ns chunk_snapshot_load_duration=0s mmap_chunk_replay_duration=436.911441ms total_replay_duration=6.648594782s
+Dec 30 15:07:32 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:32.453Z caller=compact.go:567 level=info component=tsdb msg="write block resulted in empty block" mint=1798574400000 maxt=1798581600000 duration=2.226908769s
+Dec 30 15:07:34 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:34.726Z caller=head.go:1355 level=info component=tsdb msg="Head GC completed" caller=truncateMemory duration=2.103765699s
+Dec 30 15:07:35 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:35.334Z caller=compact.go:567 level=info component=tsdb msg="write block resulted in empty block" mint=1798581600000 maxt=1798588800000 duration=607.423403ms
+Dec 30 15:07:35 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:35.439Z caller=head.go:1355 level=info component=tsdb msg="Head GC completed" caller=truncateMemory duration=105.187673ms
+Dec 30 15:07:35 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:35.439Z caller=checkpoint.go:101 level=info component=tsdb msg="Creating checkpoint" from_segment=22 to_segment=24 mint=1798588800000
+Dec 30 15:07:40 vm03-mon prometheus[1027]: ts=2026-12-30T15:07:40.491Z caller=head.go:1317 level=info component=tsdb msg="WAL checkpoint complete" first=22 last=24 duration=5.051590406s
+Dec 30 15:08:04 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 30 15:08:06 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 30 15:08:24 vm03-mon grafana[1391]: t=2026-12-30T15:08:24.355839912Z level=info caller=logger.go:218 time=2026-12-30T15:08:24.355825736Z msg="start concurrent job driver" logger=concurrent-job-driver num_drivers=3 job_timeout=20m0s lease_renewal_interval=20s
+Dec 30 15:10:02 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 30 15:10:02 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 30 15:10:06 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 30 15:14:14 vm03-mon prometheus[1027]: ts=2026-12-30T15:14:14.764Z caller=compact.go:576 level=info component=tsdb msg="write block" mint=1798632850431 maxt=1798639200000 ulid=01MB3R8425FJNHF7YHDE7MX2XY duration=4.134669882s ooo=false
+Dec 30 15:14:15 vm03-mon prometheus[1027]: ts=2026-12-30T15:14:15.679Z caller=head.go:1355 level=info component=tsdb msg="Head GC completed" caller=truncateMemory duration=837.13127ms
+Dec 30 15:14:18 vm03-mon prometheus[1027]: ts=2026-12-30T15:14:18.105Z caller=compact.go:514 level=info component=tsdb msg="compact blocks" count=3 mint=1798545994848 maxt=1798567200000 ulid=01MB3R896HV50Z741J3XMSF46B sources="[01MB15DKQ26QVAZA3MTRC89N5J 01MB1BXBD4GWTWB2NG3JN3XG0T 01MB3DYM1XJEWC9CSP2BJTCA5E]" duration=2.216270556s
+Dec 30 15:21:51 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 746ms CPU time over 3.858s wall clock time, 124.2M memory peak.
+Dec 30 15:36:50 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 723ms CPU time over 3.786s wall clock time, 119.3M memory peak.
+Dec 30 15:51:51 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 718ms CPU time over 4.499s wall clock time, 118.4M memory peak.
+Dec 30 16:06:50 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 687ms CPU time over 2.897s wall clock time, 70.2M memory peak.
+Dec 30 16:21:50 vm03-mon systemd[1]: prometheus-node-exporter-apt.service: Consumed 714ms CPU time over 3.514s wall clock time, 108.3M memory peak.
+Dec 30 16:34:45 vm03-mon systemd[1]: prometheus-node-exporter.service: Consumed 14.295s CPU time over 1h 27min 55.745s wall clock time, 25.5M memory peak, 1M memory swap peak.
+Dec 30 16:35:07 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+Dec 30 16:35:04 vm03-mon systemd[1]: grafana-server.service: Main process exited, code=killed, status=9/KILL
+Dec 30 16:35:04 vm03-mon systemd[1]: grafana-server.service: Consumed 37.049s CPU time over 1h 28min 15.627s wall clock time, 625.3M memory peak, 199.3M memory swap peak.
+Dec 30 16:35:08 vm03-mon systemd[1]: prometheus.service: Consumed 8.843s CPU time over 1h 28min 22.271s wall clock time, 234.4M memory peak, 53.8M memory swap peak.
+Dec 30 16:35:08 vm03-mon systemd[1]: dracut-shutdown.service: Consumed 702ms CPU time over 1h 28min 22.761s wall clock time, 178.9M memory peak.
+Dec 30 16:35:10 vm03-mon systemd[1]: systemd-ask-password-wall.path: Deactivated successfully.
+Dec 30 16:35:10 vm03-mon systemd[1]: Stopped systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+Dec 30 16:35:11 vm03-mon systemd-journald[525]: Under memory pressure, flushing caches.
+=== PROMETHEUS & GRAFANA TERBARU ===
+Jan 01 15:08:45 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:45.396741403Z level=info msg=starting module=*service.UsageStats
+Jan 01 15:08:45 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:45.461625296Z level=info msg=starting module=*updatemanager.PluginsService
+Jan 01 15:08:45 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:45.642447273Z level=info msg=starting module=*manager.ServiceAccountsService
+Jan 01 15:08:45 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:45.827451623Z level=info msg=starting module=*dynamic.KeyRetriever
+Jan 01 15:08:46 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:46.095463285Z level=info msg=starting module=*angulardetectorsprovider.Dynamic
+Jan 01 15:08:46 vm03-mon grafana[1420]: logger=plugin.backgroundinstaller t=2027-01-01T15:08:46.310967349Z level=error msg="Failed to get plugin info" pluginId=grafana-metricsdrilldown-app error="Get \"https://grafana.com/api/plugins/grafana-metricsdrilldown-app/versions\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
+Jan 01 15:08:46 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:46.312840245Z level=info msg=starting module=*api.HTTPServer
+Jan 01 15:08:46 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:46.755588335Z level=info msg=starting module=*authz.EmbeddedZanzanaService
+Jan 01 15:08:46 vm03-mon grafana[1420]: logger=grafanaStorageLogger t=2027-01-01T15:08:46.919334835Z level=info msg="Storage starting"
+Jan 01 15:08:46 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:46.979182053Z level=info msg=starting module=*updatemanager.GrafanaService
+Jan 01 15:08:46 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:46.99326628Z level=info msg=starting module=*manager.SecretsService
+Jan 01 15:08:47 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:47.155131779Z level=info msg=starting module=*ssosettingsimpl.Service
+Jan 01 15:08:47 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:47.155190722Z level=info msg=starting module=*notifications.NotificationService
+Jan 01 15:08:47 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:47.177031214Z level=info msg=starting module=*service.DashboardServiceImpl
+Jan 01 15:08:47 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:47.688783102Z level=info msg=starting module=*anonimpl.AnonDeviceService
+Jan 01 15:08:47 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:47.905425209Z level=info msg=starting module=*statscollector.Service
+Jan 01 15:08:47 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:47.939631649Z level=info msg=starting module=*remotecache.RemoteCache
+Jan 01 15:08:47 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:47.995718458Z level=info msg=starting module=*loginattemptimpl.Service
+Jan 01 15:08:48 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:48.39087603Z level=info msg=starting module=*rendering.RenderingService
+Jan 01 15:08:48 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:48.461932576Z level=info msg=starting module=*ngalert.AlertNG
+Jan 01 15:08:48 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:48.510171293Z level=info msg=starting module=*cleanup.CleanUpService
+Jan 01 15:08:48 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:48.597564084Z level=info msg=starting module=*supportbundlesimpl.Service
+Jan 01 15:08:48 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:48.704318056Z level=info msg=starting module=*appregistry.Service
+Jan 01 15:08:48 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:46.96986133Z level=info msg=starting module=*metricsservice.InternalMetricsService
+Jan 01 15:08:48 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:48.991243013Z level=info msg=starting module=*metric.Service
+Jan 01 15:08:49 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:49.065110144Z level=info msg=starting module=*garbagecollectionworker.Worker
+Jan 01 15:08:49 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:49.114466846Z level=info msg=starting module=*dualwrite.ZanzanaReconciler
+Jan 01 15:08:49 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:49.137042131Z level=info msg=starting module=*pushhttp.Gateway
+Jan 01 15:08:49 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:49.198669097Z level=info msg=starting module=*migrations.SecretMigrationProviderImpl
+Jan 01 15:08:49 vm03-mon grafana[1420]: logger=ngalert t=2027-01-01T15:08:49.832537072Z level=info msg="Primary node, alert rule evaluation enabled"
+Jan 01 15:08:49 vm03-mon grafana[1420]: logger=ngalert.state.manager t=2027-01-01T15:08:49.832632615Z level=info msg="Warming state cache for startup"
+Jan 01 15:08:50 vm03-mon grafana[1420]: logger=ngalert.multiorg.alertmanager t=2027-01-01T15:08:50.382719594Z level=info msg="Starting MultiOrg Alertmanager"
+Jan 01 15:08:50 vm03-mon grafana[1420]: logger=ngalert.rulesync t=2027-01-01T15:08:50.382798165Z level=info msg="Starting external ruler syncer" check_interval=10s
+Jan 01 15:08:51 vm03-mon grafana[1420]: logger=backgroundsvcs.managerAdapter t=2027-01-01T15:08:51.242849061Z level=info msg="All modules healthy"
+Jan 01 15:08:51 vm03-mon grafana[1420]: logger=app-registry t=2027-01-01T15:08:51.736427967Z level=info msg="app registry initialized"
+Jan 01 15:08:56 vm03-mon grafana[1420]: logger=plugin.backgroundinstaller t=2027-01-01T15:08:56.471731413Z level=error msg="Failed to get plugin info" pluginId=mysql error="Get \"https://grafana.com/api/plugins/mysql/versions\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
+Jan 01 15:08:57 vm03-mon grafana[1420]: logger=http.server t=2027-01-01T15:08:57.2239036Z level=info msg="HTTP Server Listen" address=[::]:3000 protocol=http subUrl= socket=
+Jan 01 15:08:57 vm03-mon grafana[1420]: logger=plugins.update.checker t=2027-01-01T15:08:57.75304253Z level=info msg="Update check succeeded" duration=10.287883463s
+Jan 01 15:08:58 vm03-mon grafana[1420]: logger=plugins.update.checker t=2027-01-01T15:08:57.992806957Z level=info msg="flag evaluation succeeded" flag="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}" details="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}"
+Jan 01 15:08:58 vm03-mon grafana[1420]: logger=grafana.update.checker t=2027-01-01T15:08:58.537546368Z level=info msg="Update check succeeded" duration=9.546943317s
+Jan 01 15:09:04 vm03-mon grafana[1420]: logger=ngalert.state.manager t=2027-01-01T15:09:03.728172048Z level=info msg="State cache has been initialized" rules=0 states=0 duration=13.895539213s
+Jan 01 15:09:04 vm03-mon grafana[1420]: logger=ngalert.scheduler t=2027-01-01T15:09:04.085609081Z level=info msg="Starting scheduler" tickInterval=10s maxAttempts=3
+Jan 01 15:09:04 vm03-mon grafana[1420]: logger=ngalert.scheduler t=2027-01-01T15:09:04.085688362Z level=info msg=starting component=ticker first_tick=2027-01-01T15:09:10Z
+Jan 01 15:10:35 vm03-mon grafana[1420]: logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories reason=getStats t=2027-01-01T15:10:35.283891541Z level=info msg="Building index using memory"
+Jan 01 15:10:38 vm03-mon grafana[1420]: logger=resource-search namespace=default group=provisioning.grafana.app resource=repositories t=2027-01-01T15:10:38.174262233Z level=info msg="Listed documents for index" documents=map[provisioning.grafana.app/repositories:0]
+Jan 01 15:11:03 vm03-mon grafana[1420]: logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories reason=getStats t=2027-01-01T15:11:02.640695273Z level=info msg="Finished building index" elapsed=26.593932994s listRV=1
+Jan 01 15:11:03 vm03-mon grafana[1420]: logger=bleve-backend namespace=default group=provisioning.grafana.app resource=repositories reason=getStats t=2027-01-01T15:11:03.456081605Z level=info msg="Storing index in cache" key="{Namespace:default Group:provisioning.grafana.app Resource:repositories}" expiration=2027-01-01T15:21:03.456077657Z
+Jan 01 15:11:03 vm03-mon grafana[1420]: t=2027-01-01T15:11:03.580312169Z level=error caller=logger.go:242 time=2027-01-01T15:11:03.479432533Z msg="cleaning up inactive secure values" error="fetching inactive secure values that need to be cleaned up: acquiring leases for inactive secure values: listing lease candidates: context deadline exceeded"
+Jan 01 15:11:09 vm03-mon grafana[1420]: logger=bleve-backend namespace=default group=playlist.grafana.app resource=playlists reason=getStats t=2027-01-01T15:11:09.792346115Z level=info msg="Building index using memory"
+Jan 01 15:11:11 vm03-mon grafana[1420]: logger=resource-search namespace=default group=playlist.grafana.app resource=playlists t=2027-01-01T15:11:11.927528386Z level=info msg="Listed documents for index" documents=map[playlist.grafana.app/playlists:0]
+Jan 01 15:11:13 vm03-mon grafana[1420]: logger=bleve-backend namespace=default group=playlist.grafana.app resource=playlists reason=getStats t=2027-01-01T15:11:13.125472855Z level=info msg="Finished building index" elapsed=2.264975738s listRV=1
+Jan 01 15:11:13 vm03-mon grafana[1420]: logger=bleve-backend namespace=default group=playlist.grafana.app resource=playlists reason=getStats t=2027-01-01T15:11:13.182222878Z level=info msg="Storing index in cache" key="{Namespace:default Group:playlist.grafana.app Resource:playlists}" expiration=2027-01-01T15:21:13.182220884Z
+Jan 01 15:11:15 vm03-mon grafana[1420]: logger=bleve-backend namespace=default group=folder.grafana.app resource=folders reason=getStats t=2027-01-01T15:11:15.015054007Z level=info msg="Building index using memory"
+Jan 01 15:11:15 vm03-mon grafana[1420]: logger=resource-search namespace=default group=folder.grafana.app resource=folders t=2027-01-01T15:11:15.769779868Z level=info msg="Listed documents for index" documents=map[folder.grafana.app/folders:0]
+Jan 01 15:11:26 vm03-mon grafana[1420]: logger=bleve-backend namespace=default group=folder.grafana.app resource=folders reason=getStats t=2027-01-01T15:11:20.247845253Z level=info msg="Finished building index" elapsed=4.58394426s listRV=1798204182570997
+Jan 01 15:11:26 vm03-mon grafana[1420]: logger=bleve-backend namespace=default group=folder.grafana.app resource=folders reason=getStats t=2027-01-01T15:11:20.247929956Z level=info msg="Storing index in cache" key="{Namespace:default Group:folder.grafana.app Resource:folders}" expiration=2027-01-01T15:21:20.247928273Z
+Jan 01 15:12:41 vm03-mon grafana[1420]: t=2027-01-01T15:12:35.472922413Z level=error caller=logger.go:242 time=2027-01-01T15:12:34.216769014Z msg="cleaning up inactive secure values" error="fetching inactive secure values that need to be cleaned up: acquiring leases for inactive secure values: listing lease candidates: context deadline exceeded"
+Jan 01 15:12:57 vm03-mon grafana[1420]: logger=infra.usagestats t=2027-01-01T15:12:57.993130426Z level=info msg="Usage stats are ready to report"
+Jan 01 15:12:58 vm03-mon grafana[1420]: t=2027-01-01T15:12:58.168227082Z level=error caller=logger.go:242 time=2027-01-01T15:12:58.168214596Z msg="cleaning up inactive secure values" error="fetching inactive secure values that need to be cleaned up: acquiring leases for inactive secure values: listing lease candidates: context deadline exceeded"
+Jan 01 15:13:27 vm03-mon grafana[1420]: logger=context userId=0 orgId=0 uname= t=2027-01-01T15:13:25.570130527Z level=info msg="Request Completed" method=GET path=/api/org status=401 remote_addr=127.0.0.1 time_ms=12894 duration=12.894266946s size=102 referer= handler=/api/org/ status_source=server errorReason=Unauthorized errorMessageID=auth.unauthorized error="cannot authenticate request"

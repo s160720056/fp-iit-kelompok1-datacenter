@@ -1,0 +1,24 @@
+=== ISI /mnt/backup-ext/moodle ===
+total 660M
+-rw-r--r-- 1 root root 205M Dec 25 19:37 app-2026-12-25.tar.gz
+-rw-r--r-- 1 root root 207M Dec 27 15:18 app-2026-12-27.tar.gz
+-rw-r--r-- 1 root root 241M Jan  1 02:10 app-2027-01-01.tar.gz
+-rw-r--r-- 1 root root  175 Dec 25 19:37 backup-2026-12-25.sha256
+-rw-r--r-- 1 root root  175 Dec 27 15:18 backup-2026-12-27.sha256
+-rw-r--r-- 1 root root  175 Jan  1 02:10 backup-2027-01-01.sha256
+-rw-r--r-- 1 root root 216K Dec 25 19:35 db-2026-12-25.sql.gz
+-rw-r--r-- 1 root root 259K Dec 27 15:18 db-2026-12-27.sql.gz
+-rw-r--r-- 1 root root 8.3M Jan  1 01:00 db-2027-01-01.sql.gz
+=== ISI SEMUA .sha256 ===
+--- backup-2026-12-25.sha256 ---
+6eab8301fd20ee45abd21c569c84c9c1ced6eb7430bd6d8c335c16059e5eca79  db-2026-12-25.sql.gz
+15399685a8b48d0259e261d4559c42492a30597d79ca7e03460136d8b6f8fecd  app-2026-12-25.tar.gz
+--- backup-2026-12-27.sha256 ---
+f82027faa97a7eb74bd62c31a6e2276c8c659a9c8ab6fc4cadb747987ce91488  db-2026-12-27.sql.gz
+1cc6d17b43f8c8540596ee0b61be52c4bacf56aba1d1bda07c21a101e3be42f8  app-2026-12-27.tar.gz
+--- backup-2027-01-01.sha256 ---
+c451ccbf8dba15055b306c4a0708d134b11dd852878d4013ab414aa937453548  db-2027-01-01.sql.gz
+b11a51aa40d0fc2bf55edcd03df69452f59f88a98ceb5cfd949ee6c5a8b72e2d  app-2027-01-01.tar.gz
+=== VERIFIKASI CHECKSUM TERBARU ===
+db-2027-01-01.sql.gz: OK
+app-2027-01-01.tar.gz: OK

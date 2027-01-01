@@ -1,0 +1,64 @@
+Dec 27 15:18:06 proxmox systemd[1]: Starting backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum...
+Dec 27 15:18:08 proxmox backup-moodle.sh[76476]: == Maintenance mode (https://172.16.123.133) ==
+Dec 27 15:18:08 proxmox backup-moodle.sh[76476]: Your site is currently in Command Line Interface (CLI) maintenance mode. No web access is allowed.
+Dec 27 15:18:36 proxmox backup-moodle.sh[76672]: db-2026-12-27.sql.gz: OK
+Dec 27 15:18:36 proxmox backup-moodle.sh[76672]: app-2026-12-27.tar.gz: OK
+Dec 27 15:18:37 proxmox backup-moodle.sh[76681]: == Maintenance mode (https://172.16.123.133) ==
+Dec 27 15:18:37 proxmox backup-moodle.sh[76681]: Maintenance mode has been disabled and the site is running normally again
+Dec 27 15:18:37 proxmox systemd[1]: backup-moodle.service: Deactivated successfully.
+Dec 27 15:18:37 proxmox systemd[1]: Finished backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum.
+Dec 27 15:18:37 proxmox systemd[1]: backup-moodle.service: Consumed 720ms CPU time, 216.4M memory peak.
+-- Boot 9285624d2a204117b9decdb6efc17bea --
+Dec 28 17:27:42 proxmox systemd[1]: Starting backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum...
+Dec 28 17:27:46 proxmox backup-moodle.sh[2028]: ssh: connect to host 10.10.10.11 port 22: No route to host
+Dec 28 17:27:49 proxmox backup-moodle.sh[2213]: ssh: connect to host 10.10.10.11 port 22: No route to host
+Dec 28 17:27:49 proxmox systemd[1]: backup-moodle.service: Main process exited, code=exited, status=255/EXCEPTION
+Dec 28 17:27:49 proxmox systemd[1]: backup-moodle.service: Failed with result 'exit-code'.
+Dec 28 17:27:49 proxmox systemd[1]: Failed to start backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum.
+-- Boot af3b6b407544469ea2ec018a833616ba --
+Dec 29 19:02:19 proxmox systemd[1]: Starting backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum...
+Dec 29 19:02:23 proxmox backup-moodle.sh[2038]: ssh: connect to host 10.10.10.11 port 22: No route to host
+Dec 29 19:02:26 proxmox backup-moodle.sh[2215]: ssh: connect to host 10.10.10.11 port 22: No route to host
+Dec 29 19:02:26 proxmox systemd[1]: backup-moodle.service: Main process exited, code=exited, status=255/EXCEPTION
+Dec 29 19:02:26 proxmox systemd[1]: backup-moodle.service: Failed with result 'exit-code'.
+Dec 29 19:02:26 proxmox systemd[1]: Failed to start backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum.
+Dec 30 01:00:14 proxmox systemd[1]: Starting backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum...
+Dec 30 01:00:14 proxmox backup-moodle.sh[99200]: == Maintenance mode (https://172.16.123.133) ==
+Dec 30 01:00:14 proxmox backup-moodle.sh[99200]: Your site is currently in Command Line Interface (CLI) maintenance mode. No web access is allowed.
+Dec 30 01:00:59 proxmox backup-moodle.sh[99346]: Read from remote host 10.10.10.11: Connection reset by peer
+Dec 30 01:00:59 proxmox backup-moodle.sh[99346]: client_loop: send disconnect: Broken pipe
+Dec 30 01:01:00 proxmox systemd[1]: backup-moodle.service: Main process exited, code=killed, status=15/TERM
+Dec 30 01:01:00 proxmox systemd[1]: backup-moodle.service: Failed with result 'signal'.
+Dec 30 01:01:00 proxmox systemd[1]: Stopped backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum.
+Dec 30 01:01:00 proxmox systemd[1]: backup-moodle.service: Consumed 1.543s CPU time, 222.3M memory peak.
+-- Boot bdeee15864674af39f63619c30a2416b --
+Dec 31 18:23:08 proxmox systemd[1]: Starting backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum...
+Dec 31 18:23:12 proxmox backup-moodle.sh[2036]: ssh: connect to host 10.10.10.11 port 22: No route to host
+Dec 31 18:23:15 proxmox backup-moodle.sh[2214]: ssh: connect to host 10.10.10.11 port 22: No route to host
+Dec 31 18:23:15 proxmox systemd[1]: backup-moodle.service: Main process exited, code=exited, status=255/EXCEPTION
+Dec 31 18:23:15 proxmox systemd[1]: backup-moodle.service: Failed with result 'exit-code'.
+Dec 31 18:23:15 proxmox systemd[1]: Failed to start backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum.
+Jan 01 01:00:14 proxmox systemd[1]: Starting backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum...
+Jan 01 01:00:17 proxmox backup-moodle.sh[103473]: == Maintenance mode (https://172.16.123.133) ==
+Jan 01 01:00:17 proxmox backup-moodle.sh[103473]: Your site is currently in Command Line Interface (CLI) maintenance mode. No web access is allowed.
+Jan 01 02:10:15 proxmox backup-moodle.sh[125127]: db-2027-01-01.sql.gz: OK
+Jan 01 02:10:15 proxmox backup-moodle.sh[125127]: app-2027-01-01.tar.gz: OK
+Jan 01 02:10:21 proxmox backup-moodle.sh[125136]: == Maintenance mode (https://172.16.123.133) ==
+Jan 01 02:10:21 proxmox backup-moodle.sh[125136]: Maintenance mode has been disabled and the site is running normally again
+Jan 01 02:10:21 proxmox systemd[1]: backup-moodle.service: Deactivated successfully.
+Jan 01 02:10:21 proxmox systemd[1]: Finished backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum.
+Jan 01 02:10:21 proxmox systemd[1]: backup-moodle.service: Consumed 2.068s CPU time, 260.4M memory peak.
+-- Boot 1922d1ba0fa24c429e124bdbf6f98ca6 --
+Jan 01 18:46:08 proxmox systemd[1]: Starting backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum...
+Jan 01 18:46:12 proxmox backup-moodle.sh[2362]: ssh: connect to host 10.10.10.11 port 22: No route to host
+Jan 01 18:46:15 proxmox backup-moodle.sh[2403]: ssh: connect to host 10.10.10.11 port 22: No route to host
+Jan 01 18:46:15 proxmox systemd[1]: backup-moodle.service: Main process exited, code=exited, status=255/EXCEPTION
+Jan 01 18:46:15 proxmox systemd[1]: backup-moodle.service: Failed with result 'exit-code'.
+Jan 01 18:46:15 proxmox systemd[1]: Failed to start backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum.
+-- Boot ea8b6a1bd8884ac6a84fb1d483fe6ca0 --
+Jan 02 04:56:39 proxmox systemd[1]: Starting backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum...
+Jan 02 04:56:43 proxmox backup-moodle.sh[2027]: ssh: connect to host 10.10.10.11 port 22: No route to host
+Jan 01 21:56:47 proxmox backup-moodle.sh[2211]: ssh: connect to host 10.10.10.11 port 22: No route to host
+Jan 01 21:56:47 proxmox systemd[1]: backup-moodle.service: Main process exited, code=exited, status=255/EXCEPTION
+Jan 01 21:56:47 proxmox systemd[1]: backup-moodle.service: Failed with result 'exit-code'.
+Jan 01 21:56:47 proxmox systemd[1]: Failed to start backup-moodle.service - Backup harian Moodle (DB + moodledata) dan verifikasi checksum.

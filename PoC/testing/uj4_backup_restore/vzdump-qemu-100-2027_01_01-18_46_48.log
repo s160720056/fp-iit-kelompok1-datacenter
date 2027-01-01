@@ -1,0 +1,26 @@
+2027-01-01 18:46:48 INFO: Starting Backup of VM 100 (qemu)
+2027-01-01 18:46:48 INFO: status = stopped
+2027-01-01 18:46:48 INFO: backup mode: stop
+2027-01-01 18:46:48 INFO: ionice priority: 7
+2027-01-01 18:46:48 INFO: VM Name: vm00-before
+2027-01-01 18:46:48 INFO: include disk 'scsi0' 'local-lvm:vm-100-disk-0' 40G
+2027-01-01 18:46:48 INFO: creating vzdump archive '/var/lib/vz/dump/vzdump-qemu-100-2027_01_01-18_46_48.vma.zst'
+2027-01-01 18:46:48 INFO: starting kvm to execute backup task
+2027-01-01 18:46:50 INFO: starting backup via QMP command
+2027-01-01 18:46:50 INFO: started backup task 'da21eded-cf43-454a-a3b8-c0bb9b4a1878'
+2027-01-01 18:46:53 INFO:   5% (2.1 GiB of 40.0 GiB) in 3s, read: 727.0 MiB/s, write: 99.4 MiB/s
+2027-01-01 18:46:57 INFO:   6% (2.5 GiB of 40.0 GiB) in 7s, read: 93.8 MiB/s, write: 88.5 MiB/s
+2027-01-01 18:47:00 INFO:   7% (2.9 GiB of 40.0 GiB) in 10s, read: 136.7 MiB/s, write: 129.9 MiB/s
+2027-01-01 18:47:04 INFO:   8% (3.3 GiB of 40.0 GiB) in 14s, read: 96.0 MiB/s, write: 94.5 MiB/s
+2027-01-01 18:47:08 INFO:   9% (3.7 GiB of 40.0 GiB) in 18s, read: 110.8 MiB/s, write: 101.6 MiB/s
+2027-01-01 18:47:11 INFO:  10% (4.2 GiB of 40.0 GiB) in 21s, read: 154.8 MiB/s, write: 88.0 MiB/s
+2027-01-01 18:47:14 INFO:  18% (7.3 GiB of 40.0 GiB) in 24s, read: 1.0 GiB/s, write: 61.3 MiB/s
+2027-01-01 18:47:18 INFO:  19% (7.7 GiB of 40.0 GiB) in 28s, read: 100.2 MiB/s, write: 86.5 MiB/s
+2027-01-01 18:47:23 INFO:  20% (8.2 GiB of 40.0 GiB) in 33s, read: 100.0 MiB/s, write: 65.1 MiB/s
+2027-01-01 18:47:28 INFO:  21% (8.4 GiB of 40.0 GiB) in 38s, read: 54.3 MiB/s, write: 54.2 MiB/s
+2027-01-01 18:47:36 INFO:  22% (8.9 GiB of 40.0 GiB) in 46s, read: 55.2 MiB/s, write: 55.1 MiB/s
+2027-01-01 18:47:42 INFO:  23% (9.3 GiB of 40.0 GiB) in 52s, read: 69.0 MiB/s, write: 66.7 MiB/s
+2027-01-01 18:47:43 ERROR: interrupted by signal
+2027-01-01 18:47:43 INFO: aborting backup job
+2027-01-01 18:47:43 INFO: stopping kvm after backup task
+2027-01-01 18:47:52 ERROR: Backup of VM 100 failed - interrupted by signal

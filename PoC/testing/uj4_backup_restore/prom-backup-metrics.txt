@@ -1,0 +1,8 @@
+=== /var/lib/node_exporter/*.prom ===
+--- /var/lib/node_exporter/backup_status.prom ---
+backup_last_status 0
+--- /var/lib/node_exporter/backup_success.prom ---
+backup_last_success_timestamp 1798744215
+=== LIVE :9100 backup_last_ ===
+backup_last_status 0
+backup_last_success_timestamp 1.798744215e+09

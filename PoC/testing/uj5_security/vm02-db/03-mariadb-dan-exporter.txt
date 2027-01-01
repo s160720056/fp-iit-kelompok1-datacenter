@@ -1,0 +1,36 @@
+=== MARIADB VARIABLES ===
+Variable_name	Value
+bind_address	10.10.10.12
+datadir	/var/lib/mariadb/
+innodb_buffer_pool_size	536870912
+log_error	
+max_connections	151
+skip_name_resolve	ON
+=== MARIADB USERS (tanpa password hash!) ===
+User	Host
+backupdb	localhost
+exporter	localhost
+mariadb.sys	localhost
+moodleuser	10.10.10.11
+mysql	localhost
+root	localhost
+=== TOP 15 TABEL MOODLE ===
+table_name	table_rows	size_mb
+mdl_sessions	321082	48.13
+mdl_logstore_standard_log	1562	0.46
+mdl_role_capabilities	1539	0.27
+mdl_upgrade_log	1235	0.16
+mdl_config_log	1771	0.14
+mdl_config_plugins	1960	0.14
+mdl_user	15	0.13
+mdl_event	16	0.10
+mdl_grade_grades_history	240	0.10
+mdl_external_functions	760	0.09
+mdl_grade_items	12	0.08
+mdl_capabilities	764	0.07
+mdl_grade_grades	120	0.07
+mdl_files	5	0.07
+mdl_tool_brickfield_areas	0	0.07
+=== TOTAL UKURAN DB MOODLE ===
+total_mb
+62.11

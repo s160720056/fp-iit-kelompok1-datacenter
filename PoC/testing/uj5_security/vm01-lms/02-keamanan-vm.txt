@@ -1,0 +1,78 @@
+=== UFW ===
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 80/tcp                     ALLOW IN    172.16.123.0/24           
+[ 2] 443/tcp                    ALLOW IN    172.16.123.0/24           
+[ 3] 22/tcp                     ALLOW IN    172.16.123.1              
+[ 4] 9100/tcp                   ALLOW IN    10.10.10.13               
+[ 5] 22/tcp                     ALLOW IN    10.10.10.1                
+[ 6] 22/tcp                     ALLOW IN    10.113.242.199            
+[ 7] 80,443/tcp                 ALLOW IN    10.113.242.0/24           
+
+=== sshd -T ===
+permitrootlogin prohibit-password
+passwordauthentication yes
+kbdinteractiveauthentication no
+=== LISTENING PORTS ===
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                                                         
+LISTEN 0      4096         0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=1679,fd=3),("systemd",pid=1,fd=104))                        
+LISTEN 0      511          0.0.0.0:80        0.0.0.0:*    users:(("nginx",pid=1576,fd=5),("nginx",pid=1575,fd=5),("nginx",pid=1574,fd=5))
+LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=586,fd=19))                                      
+LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=586,fd=17))                                      
+LISTEN 0      511          0.0.0.0:443       0.0.0.0:*    users:(("nginx",pid=1576,fd=6),("nginx",pid=1575,fd=6),("nginx",pid=1574,fd=6))
+LISTEN 0      4096     10.10.10.11:9100      0.0.0.0:*    users:(("prometheus-node",pid=1106,fd=3))                                      
+LISTEN 0      4096            [::]:22           [::]:*    users:(("sshd",pid=1679,fd=4),("systemd",pid=1,fd=105))                        
+=== SERVICES ===
+  nginx.service                                                                             loaded    active   running A high performance web server and a reverse proxy server
+  php8.5-fpm.service                                                                        loaded    active   running The PHP 8.5 FastCGI Process Manager
+  prometheus-node-exporter-apt.service                                                      loaded    inactive dead    Collect apt metrics for prometheus-node-exporter
+  prometheus-node-exporter-ipmitool-sensor.service                                          loaded    inactive dead    Collect ipmitool sensor metrics for prometheus-node-exporter
+  prometheus-node-exporter-mellanox-hca-temp.service                                        loaded    inactive dead    Collect Mellanox HCA temperatures for prometheus-node-exporter
+  prometheus-node-exporter-nvme.service                                                     loaded    inactive dead    Collect NVMe metrics for prometheus-node-exporter
+  prometheus-node-exporter-smartmon.service                                                 loaded    inactive dead    Collect SMART metrics for prometheus-node-exporter
+  prometheus-node-exporter.service                                                          loaded    active   running Prometheus exporter for machine metrics
+  qemu-guest-agent.service                                                                  loaded    active   running QEMU Guest Agent
+=== APT UPGRADABLE ===
+Listing...
+apt/resolute-updates 3.2.2ubuntu0.1 amd64 [upgradable from: 3.2.1ubuntu0.1]
+base-files/resolute-updates 14ubuntu6.3 amd64 [upgradable from: 14ubuntu6.2]
+dirmngr/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+distro-info/resolute-updates 1.15ubuntu0.1 amd64 [upgradable from: 1.15]
+dmidecode/resolute-updates 3.6-2ubuntu1 amd64 [upgradable from: 3.6-2build1]
+fwupd/resolute-updates 2.1.6-3ubuntu4~26.04.1 amd64 [upgradable from: 2.1.1-1ubuntu3.1]
+gnupg-l10n/resolute-updates 2.4.8-4ubuntu3.2 all [upgradable from: 2.4.8-4ubuntu3.1]
+gnupg-utils/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+gnupg/resolute-updates 2.4.8-4ubuntu3.2 all [upgradable from: 2.4.8-4ubuntu3.1]
+gpg-agent/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+gpg-wks-client/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+gpg/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+gpgconf/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+gpgsm/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+gpgv/resolute-updates 2.4.8-4ubuntu3.2 amd64 [upgradable from: 2.4.8-4ubuntu3.1]
+libapt-pkg7.0/resolute-updates 3.2.2ubuntu0.1 amd64 [upgradable from: 3.2.1ubuntu0.1]
+libaudit-common/resolute-updates 1:4.1.2-1ubuntu0.1 all [upgradable from: 1:4.1.2-1build1]
+libaudit1/resolute-updates 1:4.1.2-1ubuntu0.1 amd64 [upgradable from: 1:4.1.2-1build1]
+libdrm-amdgpu1/resolute-updates 2.4.134-3~ubuntu0.26.04.1 amd64 [upgradable from: 2.4.131-1]
+libdrm-common/resolute-updates 2.4.134-3~ubuntu0.26.04.1 all [upgradable from: 2.4.131-1]
+libdrm2/resolute-updates 2.4.134-3~ubuntu0.26.04.1 amd64 [upgradable from: 2.4.131-1]
+libflashrom1/resolute-updates 1.6.0-2ubuntu1.1 amd64 [upgradable from: 1.6.0-2ubuntu1]
+libfwupd3/resolute-updates 2.1.6-3ubuntu4~26.04.1 amd64 [upgradable from: 2.1.1-1ubuntu3.1]
+libldap-common/resolute-updates 2.6.13+dfsg-0ubuntu0.26.04.1 all [upgradable from: 2.6.10+dfsg-1ubuntu5]
+libldap2/resolute-updates 2.6.13+dfsg-0ubuntu0.26.04.1 amd64 [upgradable from: 2.6.10+dfsg-1ubuntu5]
+libnetplan1/resolute-updates 1.2-1ubuntu5.1 amd64 [upgradable from: 1.2-1ubuntu5]
+libnss-systemd/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+libpam-systemd/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+libsystemd-shared/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+libsystemd0/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+libtirpc-common/resolute-security 1.3.7-0.1ubuntu0.1 all [upgradable from: 1.3.7-0.1]
+libtirpc3t64/resolute-security 1.3.7-0.1ubuntu0.1 amd64 [upgradable from: 1.3.7-0.1]
+libudev1/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+mdadm/resolute-updates 4.5-5ubuntu1.1 amd64 [upgradable from: 4.5-5ubuntu1]
+motd-news-config/resolute-updates 14ubuntu6.3 all [upgradable from: 14ubuntu6.2]
+netplan-generator/resolute-updates 1.2-1ubuntu5.1 amd64 [upgradable from: 1.2-1ubuntu5]
+netplan.io/resolute-updates 1.2-1ubuntu5.1 amd64 [upgradable from: 1.2-1ubuntu5]
+open-vm-tools/resolute-updates 2:13.0.10-1ubuntu1.1 amd64 [upgradable from: 2:13.0.10-1ubuntu1]
+python-apt-common/resolute-updates 3.1.0ubuntu1.1 all [upgradable from: 3.1.0ubuntu1]
+=== UNATTENDED UPGRADES LOG ===

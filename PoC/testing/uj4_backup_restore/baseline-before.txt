@@ -1,0 +1,25 @@
+=== VERSIONS ===
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04.1 LTS
+Release:	26.04
+Codename:	resolute
+PHP 8.5.4 (cli) (built: Dec 17 2026 12:10:49) (NTS)
+nginx version: nginx/1.28.3 (Ubuntu)
+mariadb from 11.8.6-MariaDB, client 15.2 for debian-linux-gnu (x86_64) using  EditLine wrapper
+$version  = 2026100502.02;              // 20261005      = branching date YYYYMMDD - do not modify!
+$release  = '5.3.2+ (Build: 20261215)';    // Human-friendly version name
+=== DB COUNTS & CHECKSUMS ===
+mdl_user	COUNT(*)
+mdl_user	15
+mdl_course	5
+mdl_files	5
+mdl_assign_submission	0
+mdl_grade_grades	120
+Table	Checksum
+moodle.mdl_user	192491713
+moodle.mdl_course	1115197622
+moodle.mdl_files	2620081497
+moodle.mdl_assign_submission	0
+moodle.mdl_grade_grades	612558919
+=== MOODLEDATA FILEDIR ===
+file_count=6

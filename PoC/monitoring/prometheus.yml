@@ -1,0 +1,12 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: node
+    file_sd_configs:
+      - files:
+          - /etc/prometheus/targets/node.yml
+  - job_name: mariadb
+    file_sd_configs:
+      - files:
+          - /etc/prometheus/targets/mariadb.yml

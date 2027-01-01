@@ -1,0 +1,4 @@
+- targets:
+    - 10.10.10.12:9104
+  labels:
+    env: after

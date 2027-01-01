@@ -1,0 +1,51 @@
+=== WAKTU & HOST ===
+Fri Jan  1 03:11:15 PM UTC 2027
+ Static hostname: vm03-mon
+ Pretty hostname: “vm03-mon”
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: 01f38ccfe70d4e52beaf5e7e65bfc39b
+         Boot ID: 3498a8c8cd8a4d628709ab8f65446263
+    Product UUID: 01f38ccf-e70d-4e52-beaf-5e7e65bfc39b
+  Virtualization: kvm
+Operating System: Ubuntu 26.04.1 LTS
+          Kernel: Linux 7.0.0-56-generic
+    Architecture: x86-64
+ Hardware Vendor: QEMU
+  Hardware Model: Standard PC _i440FX + PIIX, 1996_
+Hardware Version: pc-i440fx-11.1
+Firmware Version: rel-1.17.0-0-gb52ca86e094d-prebuilt.qemu.org
+   Firmware Date: Tue 2014-04-01
+    Firmware Age: 12y 9month 1d
+=== OS ===
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04.1 LTS
+Release:	26.04
+Codename:	resolute
+=== IP & ROUTE ===
+lo               UNKNOWN        127.0.0.1/8 
+ens18            UP             172.16.123.135/24 
+ens19            UP             10.10.10.13/24 
+---
+default via 172.16.123.1 dev ens18 proto static 
+10.10.10.0/24 dev ens19 proto kernel scope link src 10.10.10.13 
+172.16.123.0/24 dev ens18 proto kernel scope link src 172.16.123.135 
+=== RESOURCE ===
+               total        used        free      shared  buff/cache   available
+Mem:           955Mi       292Mi        12Mi       4.8Mi       677Mi       663Mi
+Swap:          2.9Gi       545Mi       2.3Gi
+---
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   38G  8.4G   28G  24% /
+=== NTP ===
+               Local time: Fri 2027-01-01 15:11:38 UTC
+           Universal time: Fri 2027-01-01 15:11:38 UTC
+                 RTC time: Fri 2027-01-01 15:11:38
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+=== VERSI SERVICE ===
+prometheus, version 2.53.5+ds1 (branch: debian/sid, revision: 2.53.5+ds1-3)
+  build user:       team+pkg-go@tracker.debian.org
+Deprecation warning: 'grafana-server' is deprecated and will be removed in a future release. Use the 'grafana server' subcommand instead.

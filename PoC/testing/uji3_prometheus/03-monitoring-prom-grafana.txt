@@ -1,0 +1,59 @@
+=== LIVE TARGETS ===
+"instance":"10.10.10.12:9104"
+"lastError":""
+"health":"up"
+"instance":"10.10.10.11:9100"
+"lastError":""
+"health":"up"
+"instance":"10.10.10.12:9100"
+"lastError":""
+"health":"up"
+"instance":"10.10.10.13:9100"
+"lastError":""
+"health":"up"
+"instance":"10.10.10.1:9100"
+"lastError":""
+"health":"up"
+=== METRIK BACKUP DARI HOST ===
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"__name__":"backup_last_status","env":"after","instance":"10.10.10.1:9100","job":"node"},"value":[1798816354.565,"0"]}]}}
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"__name__":"backup_last_success_timestamp","env":"after","instance":"10.10.10.1:9100","job":"node"},"value":[1798816356.846,"1798744215"]}]}}
+=== UKURAN TSDB PROMETHEUS ===
+177M	/var/lib/prometheus/metrics2
+16K	/var/lib/prometheus/node-exporter
+total 60K
+drwxr-xr-x 3 prometheus prometheus 4.0K Dec 25 13:09 01MAPN47ZS96B6DP73BV5RM1NN
+drwxr-xr-x 3 prometheus prometheus 4.0K Dec 27 07:09 01MAV59H8682E7QMKM0X04Z2TD
+drwxr-xr-x 3 prometheus prometheus 4.0K Dec 28 13:31 01MAYDK3T68TSJKN0MPA7Q4BG1
+drwxr-xr-x 3 prometheus prometheus 4.0K Dec 28 15:01 01MAYJPKTXK30H3KZVHVSRCBED
+drwxr-xr-x 3 prometheus prometheus 4.0K Dec 29 17:00 01MB1BXYE4XN5A4QEZSFY2XA83
+drwxr-xr-x 3 prometheus prometheus 4.0K Dec 31 11:51 01MB5Z1G8RESD079R3DZPX3WCJ
+drwxr-xr-x 3 prometheus prometheus 4.0K Dec 31 13:51 01MB65XACW1T9QMZSXC0YADRGF
+drwxr-xr-x 3 prometheus prometheus 4.0K Dec 31 15:00 01MB69VAKYFCQTE8PEJWMA4AE0
+drwxr-xr-x 3 prometheus prometheus 4.0K Dec 31 23:00 01MB75A7SPNKBDJKZE966G5BTG
+drwxr-xr-x 3 prometheus prometheus 4.0K Jan  1 15:03 01MB8WDYZFV4ZCY7DVRC00XT7W
+drwxr-xr-x 3 prometheus prometheus 4.0K Jan  1 15:03 01MB8WEC2QK9GMF58VM1NXSR4K
+drwxr-xr-x 3 prometheus prometheus 4.0K Jan  1 15:04 01MB8WEP0A0NXS9RSK5JJGS3BX
+drwxr-xr-x 2 prometheus prometheus 4.0K Jan  1 15:03 chunks_head
+-rw-r--r-- 1 prometheus prometheus  20K Jan  1 15:12 queries.active
+drwxr-xr-x 3 prometheus prometheus 4.0K Jan  1 15:03 wal
+=== GRAFANA ANONYMOUS API CHECK (target: HTTP 401) ===
+GET /api/org HTTP 401
+=== ARGS PROSES ===
+prometh+    1054       1  0 15:02 ?        00:00:03 /usr/bin/prometheus --web.listen-address=127.0.0.1:9090
+grafana     1420       1  1 15:02 ?        00:00:08 /usr/share/grafana/bin/grafana server --config=/etc/grafana/grafana.ini --pidfile=/run/grafana/grafana-server.pid --packaging=deb cfg:default.paths.logs=/var/log/grafana cfg:default.paths.data=/var/lib/grafana cfg:default.paths.plugins=/var/lib/grafana/plugins cfg:default.paths.provisioning=/etc/grafana/provisioning cfg:default.paths.bundled_plugins=/var/lib/grafana/plugins-bundled
+prometh+    1431       1  0 15:02 ?        00:00:01 /usr/bin/prometheus-node-exporter --web.listen-address=10.10.10.13:9100
+grafana     1582    1420  0 15:03 ?        00:00:00 /var/lib/grafana/plugins/loki/gpx_grafana-loki-datasource_linux_amd64
+grafana     1592    1420  0 15:03 ?        00:00:00 /var/lib/grafana/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64
+grafana     1601    1420  0 15:04 ?        00:00:00 /var/lib/grafana/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64
+grafana     1609    1420  0 15:04 ?        00:00:00 /var/lib/grafana/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64
+grafana     1616    1420  0 15:04 ?        00:00:00 /var/lib/grafana/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64
+grafana     1623    1420  0 15:04 ?        00:00:00 /var/lib/grafana/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64
+grafana     1631    1420  0 15:04 ?        00:00:00 /var/lib/grafana/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64
+grafana     1639    1420  0 15:04 ?        00:00:00 /var/lib/grafana/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64
+grafana     1646    1420  0 15:04 ?        00:00:00 /var/lib/grafana/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64
+grafana     1653    1420  0 15:05 ?        00:00:00 /var/lib/grafana/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64
+grafana     1659    1420  0 15:05 ?        00:00:00 /var/lib/grafana/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64
+grafana     1666    1420  0 15:05 ?        00:00:00 /var/lib/grafana/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64
+grafana     1673    1420  0 15:05 ?        00:00:00 /var/lib/grafana/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64
+grafana     1679    1420  0 15:05 ?        00:00:00 /var/lib/grafana/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64
+grafana     1686    1420  0 15:05 ?        00:00:00 /var/lib/grafana/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64

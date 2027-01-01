@@ -1,0 +1,21 @@
+=== ISI /var/lib/vz/dump ===
+total 14G
+-rw-r--r-- 1 root root  797 Dec 27 12:59 baseline-before.txt
+-rw-r--r-- 1 root root  811 Dec 27 12:59 filedir-before.sha256
+-rw------- 1 root root 205M Dec 27 12:58 proxmox-host-backup-kit.tar.gz
+-rw-r--r-- 1 root root  537 Dec 27 12:58 SHA256SUMS.txt
+-rw-r--r-- 1 root root 4.8K Dec 27 12:59 vzdump-qemu-100-2026_12_25-20_27_42.log
+-rw-r--r-- 1 root root 3.8G Dec 27 12:55 vzdump-qemu-100-2026_12_25-20_27_42.vma.zst
+-rw-r--r-- 1 root root 2.0K Jan  1 18:47 vzdump-qemu-100-2027_01_01-18_46_48.log
+-rw-r--r-- 1 root root 4.4K Dec 27 12:59 vzdump-qemu-101-2026_12_25-20_30_16.log
+-rw-r--r-- 1 root root 3.2G Dec 27 12:56 vzdump-qemu-101-2026_12_25-20_30_16.vma.zst
+-rw-r--r-- 1 root root 3.8K Dec 27 12:59 vzdump-qemu-102-2026_12_25-20_33_12.log
+-rw-r--r-- 1 root root 2.9G Dec 27 12:57 vzdump-qemu-102-2026_12_25-20_33_12.vma.zst
+-rw-r--r-- 1 root root 4.0K Dec 27 12:59 vzdump-qemu-103-2026_12_25-20_34_45.log
+-rw-r--r-- 1 root root 3.6G Dec 27 12:58 vzdump-qemu-103-2026_12_25-20_34_45.vma.zst
+=== SHA256SUMS.txt ===
+ffc1186d2b0699b158941e91c2b014ded58397bbb17bf7f80f9399c7eacb1c53  vzdump-qemu-100-2026_12_25-20_27_42.vma.zst
+933a89232a31979f89eafdd33f257e8ae55dd5bbec8a88dcf01732706444a40b  vzdump-qemu-101-2026_12_25-20_30_16.vma.zst
+55ecc52b8f92b463f48946219ad892f6146d0535028df867eaae66397d5d1874  vzdump-qemu-102-2026_12_25-20_33_12.vma.zst
+c402f1761afb3f938eebcffaeec6cecd3d0c052362cbbc5905f9a80b716c6390  vzdump-qemu-103-2026_12_25-20_34_45.vma.zst
+31f5428fc49e2fb6734ae4ad179498af5b9238aa5122076bc5e622b84e36c329  proxmox-host-backup-kit.tar.gz

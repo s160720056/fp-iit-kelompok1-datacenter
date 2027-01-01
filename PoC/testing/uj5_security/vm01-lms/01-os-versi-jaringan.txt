@@ -1,0 +1,52 @@
+=== WAKTU & HOST ===
+Fri Jan  1 03:08:33 PM UTC 2027
+ Static hostname: vm01-lms
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: fecd908fdc19410e98ab32dffedbf495
+         Boot ID: ba35376087284572bfcc86a5bf713807
+    Product UUID: fecd908f-dc19-410e-98ab-32dffedbf495
+  Virtualization: kvm
+Operating System: Ubuntu 26.04.1 LTS
+          Kernel: Linux 7.0.0-56-generic
+    Architecture: x86-64
+ Hardware Vendor: QEMU
+  Hardware Model: Standard PC _i440FX + PIIX, 1996_
+Hardware Version: pc-i440fx-11.1
+Firmware Version: rel-1.17.0-0-gb52ca86e094d-prebuilt.qemu.org
+   Firmware Date: Tue 2014-04-01
+    Firmware Age: 12y 9month 1d
+=== OS ===
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04.1 LTS
+Release:	26.04
+Codename:	resolute
+=== IP & ROUTE ===
+lo               UNKNOWN        127.0.0.1/8 
+ens18            UP             172.16.123.133/24 
+ens19            UP             10.10.10.11/24 
+---
+default via 172.16.123.1 dev ens18 proto static 
+10.10.10.0/24 dev ens19 proto kernel scope link src 10.10.10.11 
+172.16.123.0/24 dev ens18 proto kernel scope link src 172.16.123.133 
+=== RESOURCE ===
+               total        used        free      shared  buff/cache   available
+Mem:           1.4Gi       353Mi       698Mi       7.5Mi       545Mi       1.1Gi
+Swap:          2.9Gi          0B       2.9Gi
+---
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   38G  8.2G   28G  23% /
+=== NTP ===
+               Local time: Fri 2027-01-01 15:08:33 UTC
+           Universal time: Fri 2027-01-01 15:08:33 UTC
+                 RTC time: Fri 2027-01-01 15:08:33
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+=== VERSI SERVICE ===
+PHP 8.5.4 (cli) (built: Dec 17 2026 12:10:49) (NTS)
+nginx version: nginx/1.28.3 (Ubuntu)
+mariadb from 11.8.6-MariaDB, client 15.2 for debian-linux-gnu (x86_64) using  EditLine wrapper
+$version  = 2026100502.02;              // 20261005      = branching date YYYYMMDD - do not modify!
+$release  = '5.3.2+ (Build: 20261215)';    // Human-friendly version name

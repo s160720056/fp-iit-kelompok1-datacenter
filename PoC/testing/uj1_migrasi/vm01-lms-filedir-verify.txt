@@ -1,0 +1,6 @@
+/var/www/moodledata/filedir/0c/51/0c5190a24c3943966541401c883eacaa20ca20cb: OK
+/var/www/moodledata/filedir/5f/8e/5f8e911d0da441e36f47c5c46f4393269211ca56: OK
+/var/www/moodledata/filedir/75/c1/75c101cb8cb34ea573cd25ac38f8157b1de901b8: OK
+/var/www/moodledata/filedir/8c/96/8c96a486d5801e0f4ab8c411f561f1c687e1f865: OK
+/var/www/moodledata/filedir/da/39/da39a3ee5e6b4b0d3255bfef95601890afd80709: OK
+/var/www/moodledata/filedir/warning.txt: OK
