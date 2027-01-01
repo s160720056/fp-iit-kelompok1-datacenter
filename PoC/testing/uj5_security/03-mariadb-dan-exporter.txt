@@ -1,0 +1,31 @@
+=== MARIADB VERSION ===
+mariadb from 11.8.6-MariaDB, client 15.2 for debian-linux-gnu (x86_64) using  EditLine wrapper
+=== VARIABLES ===
+Variable_name	Value
+bind_address	10.10.10.12
+character_set_server	utf8mb4
+collation_server	utf8mb4_uca1400_ai_ci
+innodb_buffer_pool_size	536870912
+version	11.8.6-MariaDB-5ubuntu0.1 from Ubuntu
+=== KONFIGURASI MARIADB (tanpa password) ===
+/etc/mysql/mariadb.conf.d/60-galera.cnf:19:#bind-address = 0.0.0.0
+/etc/mysql/mariadb.conf.d/50-server.cnf:27:bind-address = 10.10.10.12
+/etc/mysql/mariadb.conf.d/50-server.cnf:103:# https://mariadb.com/kb/en/innodb-system-variables/#innodb_buffer_pool_size
+/etc/mysql/mariadb.conf.d/50-server.cnf:104:#innodb_buffer_pool_size = 8G
+/etc/mysql/mariadb.conf.d/99-buffer-pool.cnf:2:innodb_buffer_pool_size = 512M
+=== UKURAN DB MOODLE ===
+du: cannot access '/var/lib/mysql/moodle': No such file or directory
+=== MYSQLD EXPORTER ===
+cat: /etc/default/prometheus-mysqld-exporter: Permission denied
+● prometheus-mysqld-exporter.service - Prometheus exporter for MySQL server
+     Loaded: loaded (/usr/lib/systemd/system/prometheus-mysqld-exporter.service; enabled; preset: enabled)
+     Active: active (running) since Sun 2026-12-27 07:09:11 UTC; 2h 17min ago
+ Invocation: 719846be0d1a46ee8b55f722a72d04b9
+       Docs: man:prometheus-mysqld-exporter(1)
+   Main PID: 1053 (prometheus-mysq)
+      Tasks: 7 (limit: 943)
+     Memory: 20.3M (peak: 21.4M)
+        CPU: 6.646s
+     CGroup: /system.slice/prometheus-mysqld-exporter.service
+             └─1053 /usr/bin/prometheus-mysqld-exporter --web.listen-address=10.10.10.12:9104 --config.my-cnf=/etc/.mysqld_exporter.cnf
+

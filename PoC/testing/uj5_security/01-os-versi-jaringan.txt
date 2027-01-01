@@ -1,0 +1,64 @@
+=== HOSTNAME & WAKTU ===
+vm01-lms
+Sun Dec 27 09:26:35 AM UTC 2026
+Sun Dec 27 09:26:35 AM UTC 2026
+=== OS ===
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04.1 LTS
+Release:	26.04
+Codename:	resolute
+=== KERNEL ===
+7.0.0-56-generic
+=== RAM & SWAP ===
+               total        used        free      shared  buff/cache   available
+Mem:           1.4Gi       467Mi       224Mi        30Mi       966Mi       990Mi
+Swap:          2.9Gi       8.0Ki       2.9Gi
+=== DISK ===
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   38G  6.9G   29G  20% /
+=== IP ===
+lo               UNKNOWN        127.0.0.1/8 
+ens18            UP             172.16.123.133/24 
+ens19            UP             10.10.10.11/24 
+=== NETPLAN (nama file & isi) ===
+total 16
+drwxr-xr-x   2 root root 4096 Dec 27 08:06 .
+drwxr-xr-x 120 root root 4096 Dec 25 12:32 ..
+-rw-------   1 root root  252 Dec 27 08:17 50-ens18-static.yaml
+-rw-------   1 root root  107 Dec 25 07:35 60-vmbr1.yaml
+==> /etc/netplan/50-ens18-static.yaml <==
+network:
+  version: 2
+  ethernets:
+    ens18:
+      dhcp4: false
+      addresses:
+        - 172.16.123.133/24
+      routes:
+        - to: default
+          via: 172.16.123.1
+      nameservers:
+        addresses:
+          - 8.8.8.8
+          - 1.1.1.1
+
+==> /etc/netplan/60-vmbr1.yaml <==
+network:
+  version: 2
+  ethernets:
+    ens19:
+      dhcp4: false
+      addresses:
+        - 10.10.10.11/24
+=== NTP ===
+               Local time: Sun 2026-12-27 09:26:38 UTC
+           Universal time: Sun 2026-12-27 09:26:38 UTC
+                 RTC time: Sun 2026-12-27 09:26:38
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+=== NODE EXPORTER ===
+ARGS="--web.listen-address=10.10.10.11:9100"
+node_exporter, version 1.10.2 (branch: debian/sid, revision: 1.10.2-1)
+  build user:       team+pkg-go@tracker.debian.org

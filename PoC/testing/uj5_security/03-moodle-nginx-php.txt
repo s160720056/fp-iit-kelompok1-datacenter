@@ -1,0 +1,111 @@
+=== PHP & NGINX ===
+PHP 8.5.4 (cli) (built: Dec 17 2026 12:10:49) (NTS)
+Copyright (c) The PHP Group
+nginx version: nginx/1.28.3 (Ubuntu)
+=== MODUL PHP KUNCI ===
+curl
+gd
+intl
+libxml
+mbstring
+mysqli
+SimpleXML
+soap
+sodium
+xml
+xmlreader
+xmlwriter
+Zend OPcache
+zip
+Zend OPcache
+=== OPCACHE SETTINGS ===
+opcache.enable => On => On
+opcache.enable_cli => Off => Off
+opcache.enable_file_override => Off => Off
+opcache.interned_strings_buffer => 8 => 8
+opcache.max_accelerated_files => 10000 => 10000
+opcache.memory_consumption => 128 => 128
+opcache.revalidate_freq => 2 => 2
+=== VERSI MOODLE ===
+/var/www/moodle/public/version.php:$version  = 2026100502.02;              // 20261005      = branching date YYYYMMDD - do not modify!
+/var/www/moodle/public/version.php:$release  = '5.3.2+ (Build: 20261215)';    // Human-friendly version name
+=== UKURAN DIREKTORI ===
+748M	/var/www/moodle
+19M	/var/www/moodledata
+=== NGINX CONFIG ===
+server {
+    listen 80;
+    server_name _;
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    server_name _;
+
+    ssl_certificate     /etc/ssl/certs/moodle.crt;
+    ssl_certificate_key /etc/ssl/private/moodle.key;
+
+    root /var/www/moodle/public;
+    index index.php index.html;
+    client_max_body_size 100M;
+
+    location / {
+        try_files $uri $uri/ /index.php?$query_string;
+    }
+
+    location ~ [^/]\.php(/|$) {
+        fastcgi_split_path_info ^(.+\.php)(/.+)$;
+        fastcgi_index index.php;
+        fastcgi_pass unix:/run/php/php8.5-fpm.sock;
+        include fastcgi_params;
+        fastcgi_param PATH_INFO $fastcgi_path_info;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+    }
+
+    location /dataroot/ {
+        internal;
+        alias /var/www/moodledata/;
+    }
+}
+=== CONFIG.PHP (password disensor) ===
+<?php  // Moodle configuration file
+
+unset($CFG);
+global $CFG;
+$CFG = new stdClass();
+
+$CFG->dbtype = 'mariadb';
+$CFG->dblibrary = 'native';
+$CFG->dbhost    = '10.10.10.12';
+$CFG->dbname    = 'moodle';
+$CFG->dbuser    = 'moodleuser';
+$CFG->dbpass    = "***MASKED***";
+$CFG->prefix    = 'mdl_';
+$CFG->dboptions = array (
+  'dbpersist' => 0,
+  'dbport' => '',
+  'dbsocket' => '',
+  'dbcollation' => 'utf8mb4_unicode_ci',
+);
+
+$CFG->wwwroot   = 'https://172.16.123.133';
+$CFG->dataroot  = '/var/www/moodledata';
+$CFG->admin     = 'admin';
+
+$CFG->directorypermissions = 0777;
+
+require_once(__DIR__ . '/lib/setup.php');
+
+// There is no php closing tag in this file,
+// it is intentional because it prevents trailing whitespace problems!
+=== HEADER HTTPS ===
+HTTP/1.1 303 See Other
+Server: nginx/1.28.3 (Ubuntu)
+Date: Sun, 27 Dec 2026 09:26:40 GMT
+Content-Type: text/html; charset=UTF-8
+Connection: keep-alive
+X-Redirect-By: Moodle
+Location: https://172.16.123.133/login/index.php
+Content-Language: en
+

@@ -1,0 +1,144 @@
+=== WAKTU ===
+Sun Dec 27 04:24:17 PM WIB 2026
+=== CPU ===
+CPU(s):                                  12
+Model name:                              AMD Ryzen 5 5500
+Thread(s) per core:                      2
+Core(s) per socket:                      6
+Socket(s):                               1
+CPU(s) scaling MHz:                      77%
+Virtualization:                          AMD-V
+=== RAM ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       5.7Gi       1.0Gi        49Mi       1.1Gi       1.9Gi
+Swap:          7.6Gi       8.0Ki       7.6Gi
+	Error Correction Type: None
+	Type: Unknown
+	Size: 8 GB
+	Type: DDR4
+	Speed: 3200 MT/s
+	Configured Memory Speed: 3200 MT/s
+	Non-Volatile Size: None
+	Volatile Size: 8 GB
+	Cache Size: None
+	Logical Size: None
+	Type: Unknown
+	Type: Unknown
+=== DISK FISIK (lsblk -d) ===
+NAME      SIZE ROTA MODEL
+sda     931.5G    1 HGST HTS541010B7
+sdb       1.8T    1 Blueendless
+sdc     465.8G    1 ASM1153E
+nvme0n1 238.5G    0 SAMSUNG MZAL8256HDJD-00BL2
+=== PARTISI & MOUNT ===
+NAME                           SIZE TYPE FSTYPE      MOUNTPOINTS
+sda                          931.5G disk             
+├─sda1                         100M part vfat        
+├─sda2                          16M part             
+└─sda3                       931.2G part ntfs        
+sdb                            1.8T disk             
+├─sdb1                        1007K part             
+├─sdb2                           1G part vfat        /boot/efi
+└─sdb3                         1.8T part LVM2_member 
+  ├─pve-swap                   7.6G lvm  swap        [SWAP]
+  ├─pve-root                    96G lvm  ext4        /
+  ├─pve-data_tmeta            15.9G lvm              
+  │ └─pve-data-tpool           1.7T lvm              
+  │   ├─pve-data               1.7T lvm              
+  │   ├─pve-vm--100--disk--0    40G lvm              
+  │   ├─pve-vm--101--disk--0    40G lvm              
+  │   ├─pve-vm--102--disk--0    40G lvm              
+  │   └─pve-vm--103--disk--0    40G lvm              
+  └─pve-data_tdata             1.7T lvm              
+    └─pve-data-tpool           1.7T lvm              
+      ├─pve-data               1.7T lvm              
+      ├─pve-vm--100--disk--0    40G lvm              
+      ├─pve-vm--101--disk--0    40G lvm              
+      ├─pve-vm--102--disk--0    40G lvm              
+      └─pve-vm--103--disk--0    40G lvm              
+sdc                          465.8G disk             
+├─sdc1                         200M part vfat        
+├─sdc2                       412.7G part apfs        
+└─sdc3                        52.9G part exfat       
+nvme0n1                      238.5G disk             
+├─nvme0n1p1                    260M part vfat        
+├─nvme0n1p2                     16M part             
+├─nvme0n1p3                  236.3G part ntfs        
+└─nvme0n1p4                      2G part ntfs        
+=== NIC & IP ===
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+nic0             DOWN           00:e0:70:df:bc:45 <BROADCAST,MULTICAST> 
+wlp6s0           UP             e8:bf:b8:d7:01:13 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+vmbr0            UP             9e:7f:81:07:cf:fb <BROADCAST,MULTICAST,UP,LOWER_UP> 
+vmbr1            UP             42:ac:dd:9b:0a:c5 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+tap103i0         UNKNOWN        ee:bb:c1:5c:ce:1d <BROADCAST,MULTICAST,PROMISC,UP,LOWER_UP> 
+fwbr103i0        UP             86:0b:67:4e:54:90 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+fwpr103p0@fwln103i0 UP             9e:7f:81:07:cf:fb <BROADCAST,MULTICAST,UP,LOWER_UP> 
+fwln103i0@fwpr103p0 UP             86:0b:67:4e:54:90 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+tap103i1         UNKNOWN        66:08:f7:cb:12:45 <BROADCAST,MULTICAST,PROMISC,UP,LOWER_UP> 
+fwbr103i1        UP             26:56:cb:8d:5e:4a <BROADCAST,MULTICAST,UP,LOWER_UP> 
+fwpr103p1@fwln103i1 UP             42:ac:dd:9b:0a:c5 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+fwln103i1@fwpr103p1 UP             26:56:cb:8d:5e:4a <BROADCAST,MULTICAST,UP,LOWER_UP> 
+tap101i0         UNKNOWN        0e:e1:c3:35:f7:2b <BROADCAST,MULTICAST,PROMISC,UP,LOWER_UP> 
+fwbr101i0        UP             2e:ce:b7:0d:43:03 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+fwpr101p0@fwln101i0 UP             ba:b5:c5:25:35:b7 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+fwln101i0@fwpr101p0 UP             2e:ce:b7:0d:43:03 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+tap101i1         UNKNOWN        66:a9:8e:5b:ac:25 <BROADCAST,MULTICAST,PROMISC,UP,LOWER_UP> 
+fwbr101i1        UP             ca:31:fb:77:91:2d <BROADCAST,MULTICAST,UP,LOWER_UP> 
+fwpr101p1@fwln101i1 UP             36:18:cb:b4:1a:fe <BROADCAST,MULTICAST,UP,LOWER_UP> 
+fwln101i1@fwpr101p1 UP             ca:31:fb:77:91:2d <BROADCAST,MULTICAST,UP,LOWER_UP> 
+tap102i1         UNKNOWN        e2:fe:90:53:b1:83 <BROADCAST,MULTICAST,PROMISC,UP,LOWER_UP> 
+fwbr102i1        UP             82:03:88:11:b0:45 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+fwpr102p1@fwln102i1 UP             66:e7:b4:af:f7:d9 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+fwln102i1@fwpr102p1 UP             82:03:88:11:b0:45 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+---
+lo               UNKNOWN        127.0.0.1/8 
+wlp6s0           UP             10.113.242.74/24 
+vmbr0            UP             172.16.123.1/24 
+vmbr1            UP             10.10.10.1/24 
+--- WI-FI ---
+Connected to 46:91:7a:c0:2e:eb (on wlp6s0)
+	SSID: a
+	freq: 2462.0
+	RX: 39421671 bytes (99790 packets)
+	TX: 28122000 bytes (64311 packets)
+	signal: -79 dBm
+	rx bitrate: 34.4 MBit/s HE-MCS 3 HE-NSS 1 HE-GI 0 HE-DCM 0
+	tx bitrate: 34.4 MBit/s HE-MCS 3 HE-NSS 1 HE-GI 0 HE-DCM 0
+	bss flags: short-preamble short-slot-time
+	dtim period: 2
+	beacon int: 100
+--- ethtool bonding_masters ---
+--- ethtool nic0 ---
+	Link detected: no
+=== PROXMOX VERSION ===
+proxmox-ve: 9.3.0 (running kernel: 7.0.14-30-pve)
+pve-manager: 9.3.1 (running version: 9.3.1/4cbab754a7da645d)
+proxmox-kernel-helper: 9.2.2
+proxmox-kernel-7.0: 7.0.14-30
+proxmox-kernel-7.0.14-30-pve-signed: 7.0.14-30
+amd64-microcode: 3.20251202.1~bpo13+1
+ceph-fuse: 20.2.5-pve1
+corosync: 3.2.0-pve1
+criu: 4.1.1-1
+frr-pythontools: 10.6.1-1+pve3
+ifupdown2: 3.3.0-1+pmx14
+ksm-control-daemon: 1.5-1
+libjs-extjs: 7.0.0-9
+libproxmox-acme-perl: 1.7.3
+libproxmox-backup-qemu0: 2.0.4
+=== DISK USAGE & STORAGE ===
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/pve-root   94G   19G   71G  21% /
+/dev/mapper/pve-root   94G   19G   71G  21% /
+Name             Type     Status     Total (KiB)      Used (KiB) Available (KiB)        %
+local             dir     active        98497780        19189036        74259196   19.48%
+local-lvm     lvmthin     active      1793474560        29233635      1764240924    1.63%
+=== NTP ===
+               Local time: Sun 2026-12-27 16:24:18 WIB
+           Universal time: Sun 2026-12-27 09:24:18 UTC
+                 RTC time: Sun 2026-12-27 09:24:17
+                Time zone: Asia/Jakarta (WIB, +0700)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
