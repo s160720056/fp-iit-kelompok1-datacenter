@@ -1,0 +1,55 @@
+services:
+  # [DATABASE] MariaDB 11.4 untuk penyimpanan skema & data Moodle
+  moodle_db:
+    image: mariadb:11.4
+    container_name: moodle_db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: moodle
+      MYSQL_USER: moodleuser
+      MYSQL_PASSWORD: moodlepass
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    volumes:
+      - moodle_db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  # [MOODLE] & [BACKEND] PHP 8.3 + Apache + Moodle Core
+  moodle:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: moodle_lms
+    restart: unless-stopped
+    depends_on:
+      moodle_db:
+        condition: service_healthy
+    ports:
+      - "8080:80"
+    environment:
+      MOODLE_DB_HOST: moodle_db
+      MOODLE_DB_NAME: moodle
+      MOODLE_DB_USER: moodleuser
+      MOODLE_DB_PASS: moodlepass
+      MOODLE_URL: http://localhost:8080
+      # [ADMIN] Konfigurasi akun Administrator Moodle
+      MOODLE_ADMIN_USER: admin
+      MOODLE_ADMIN_PASS: Admin123!
+      MOODLE_ADMIN_EMAIL: admin@lms.local
+      MOODLE_SITE_FULLNAME: "Moodle Learning Engine (SIAKAD)"
+      MOODLE_SITE_SHORTNAME: "MoodleEngine"
+    volumes:
+      - ./moodle:/var/www/html
+      - moodledata:/var/www/moodledata
+      - ./scripts:/opt/moodle-scripts
+
+volumes:
+  moodle_db_data:
+  moodledata:
