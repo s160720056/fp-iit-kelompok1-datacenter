@@ -1,13 +1,37 @@
-# Deklarasi Penggunaan AI
+# Deklarasi Penggunaan AI (Declaration of GenAI)
 
+## Identitas Penulis
 - **NIM:** 261231048
 - **Nama:** Muhammad Rakha Akbar
 - **Jenis:** Untuk Moodle dan Database
 - **Tanggal:** 2 Januari 2027
 
-## Prompt yang Digunakan (Real-Time Session Log)
+---
 
-Berikut adalah rangkaian prompt aktual yang digunakan dalam sesi pengembangan integrasi Moodle dan Database:
+## 3 Elemen Wajib Deklarasi
+
+1. **Nama & Versi Tools**
+   - Google Antigravity AI Assistant (Gemini, accessed January 2027)
+
+2. **Tujuan Penggunaan**
+   - Membantu perancangan arsitektur dan setup Docker Moodle LMS (`github.com/moodle/moodle`) bersama database MariaDB, pembuatan script seeder dataset dummy, penandaan komponen (`[DATABASE]`, `[BACKEND]`, `[ADMIN]`, `[MOODLE]`), perbaikan konfigurasi TypeScript (`tsconfig.aliases.json`), serta penyusunan dokumentasi proyek.
+
+3. **Pernyataan Verifikasi**
+   - Penulis telah meninjau, menguji, dan mengedit seluruh konten maupun kode yang dibantu oleh AI, serta bertanggung jawab penuh atas isi dan hasil akhir proyek ini.
+
+---
+
+## Kalimat Deklarasi (Template Universal)
+
+**Bahasa Indonesia:**
+> "Penulis menggunakan Google Antigravity AI Assistant (Gemini, diakses Januari 2027) untuk membantu setup Moodle LMS dan database, penyusunan seeder dataset dummy, penandaan komponen sistem, serta penyusunan dokumentasi. Penulis telah meninjau dan mengedit seluruh konten yang dibantu oleh AI serta bertanggung jawab penuh atas isi proyek ini."
+
+**English (Academic Template):**
+> "The authors used Google Antigravity AI Assistant (Gemini) (accessed January 2027) to assist with Moodle LMS and database setup, dummy dataset seeding, system component tagging, and documentation. The authors reviewed and edited all AI-assisted content and take full responsibility for the content of the publication."
+
+---
+
+## Log Prompt yang Digunakan
 
 1. **Inisialisasi Moodle & Dataset Dummy**
    > "oke aku mau bangun menggunakan dataset dummy saja ya dan menggunakan moodle github yaa ini untuk frontend nya ya https://github.com/moodle/moodle"
